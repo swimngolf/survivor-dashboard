@@ -299,6 +299,17 @@ tr:hover td { background: #1c2128; }
     </div>
   </div>
 
+  <!-- NHL Fade Tracker Section (tracking only) -->
+  <div class="panel" style="margin-bottom:24px">
+    <h2 id="fadeHeader">🔄 NHL Fade Tracker</h2>
+    <p style="font-size:11px;color:#8b949e;margin:-4px 0 10px 0">Tracking only, not part of the 💰 record. When 3+ pickers agree on an NHL pick with no opposition, the crowd has historically lost, so this tracks taking the other side. Under review for adding to the model.</p>
+    <table id="fadeTable">
+      <thead><tr><th>Date</th><th>Crowd Pick</th><th>Fade (take this)</th><th>Game</th><th>Result</th></tr></thead>
+      <tbody id="fadeBody"></tbody>
+    </table>
+    <div class="empty-state" id="emptyFades" style="display:none"><p>No NHL fade spots yet.</p></div>
+  </div>
+
   <!-- Monthly Leaders Section -->
   <div class="panel" style="margin-bottom:24px">
     <h2>📅 Monthly Leaders - Pending Picks</h2>
@@ -356,7 +367,7 @@ function getDB() {
 }
 
 function saveDB(db) {
-  localStorage.setItem(DB_KEY, JSON.stringify(db));
+  try { localStorage.setItem(DB_KEY, JSON.stringify(db)); } catch (e) { /* storage full: page still works from embedded data */ }
 }
 
 // Seed today's data from the embedded JSON below
@@ -371,6 +382,7 @@ function seedData() {
       db.outcomes[date] = SEED_DATA.outcomes[date];
     });
     if (SEED_DATA.monthly) db.monthly = SEED_DATA.monthly;
+    if (SEED_DATA.fades) db.fades = SEED_DATA.fades;
     db.meta.lastUpdated = SEED_DATA.meta?.lastUpdated || db.meta.lastUpdated;
     saveDB(db);
   }
@@ -320545,6 +320557,791 @@ const SEED_DATA = {
     "2026-12-01": [],
     "2026-12-02": []
   },
+  "fades": {
+    "2026-04-02": [
+      {
+        "crowdPick": "BUF +103",
+        "fadePick": "Ottawa ML",
+        "game": "Buffalo vs Ottawa",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "1-4"
+      },
+      {
+        "crowdPick": "Over 5.5",
+        "fadePick": "Under 5.5",
+        "game": "Detroit vs Philadelphia",
+        "pickCount": 3,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "4-2"
+      }
+    ],
+    "2026-04-03": [],
+    "2026-04-04": [],
+    "2026-04-05": [
+      {
+        "crowdPick": "CAR -127",
+        "fadePick": "Ottawa ML",
+        "game": "Carolina vs Ottawa",
+        "pickCount": 5,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "3-6"
+      }
+    ],
+    "2026-04-06": [],
+    "2026-04-07": [],
+    "2026-04-08": [],
+    "2026-04-09": [
+      {
+        "crowdPick": "PIT -107",
+        "fadePick": "New Jersey ML",
+        "game": "Pittsburgh vs New Jersey",
+        "pickCount": 3,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "5-2"
+      },
+      {
+        "crowdPick": "PHI +106",
+        "fadePick": "Detroit ML",
+        "game": "Philadelphia vs Detroit",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "3-6"
+      },
+      {
+        "crowdPick": "DAL -120",
+        "fadePick": "Minnesota ML",
+        "game": "Minnesota vs Dallas",
+        "pickCount": 3,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "4-5"
+      }
+    ],
+    "2026-04-10": [],
+    "2026-04-11": [
+      {
+        "crowdPick": "MIN -124",
+        "fadePick": "Nashville ML",
+        "game": "Minnesota vs Nashville",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "1-2"
+      },
+      {
+        "crowdPick": "WIN -128",
+        "fadePick": "Philadelphia ML",
+        "game": "Philadelphia vs Winnipeg",
+        "pickCount": 5,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "7-1"
+      }
+    ],
+    "2026-04-12": [],
+    "2026-04-13": [
+      {
+        "crowdPick": "Under 6.0",
+        "fadePick": "Over 6.0",
+        "game": "Winnipeg vs Vegas",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "2-6"
+      }
+    ],
+    "2026-04-14": [],
+    "2026-04-15": [],
+    "2026-04-16": [
+      {
+        "crowdPick": "Over 6.0",
+        "fadePick": "Under 6.0",
+        "game": "Seattle vs Colorado",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "0-2"
+      }
+    ],
+    "2026-04-17": [],
+    "2026-04-18": [
+      {
+        "crowdPick": "Over 6.0",
+        "fadePick": "Under 6.0",
+        "game": "Ottawa vs Carolina",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "0-2"
+      }
+    ],
+    "2026-04-19": [],
+    "2026-04-20": [],
+    "2026-04-21": [],
+    "2026-04-22": [
+      {
+        "crowdPick": "MIN -124",
+        "fadePick": "Dallas ML",
+        "game": "Dallas vs Minnesota",
+        "pickCount": 13,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "4-3"
+      }
+    ],
+    "2026-04-23": [
+      {
+        "crowdPick": "Under 5.5",
+        "fadePick": "Over 5.5",
+        "game": "Colorado vs Los Angeles",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "4-2"
+      }
+    ],
+    "2026-04-24": [
+      {
+        "crowdPick": "VEG -109",
+        "fadePick": "Utah ML",
+        "game": "Vegas vs Utah",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "2-4"
+      }
+    ],
+    "2026-04-25": [
+      {
+        "crowdPick": "CAR -109",
+        "fadePick": "Ottawa ML",
+        "game": "Carolina vs Ottawa",
+        "pickCount": 3,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "4-2"
+      }
+    ],
+    "2026-04-26": [],
+    "2026-04-27": [
+      {
+        "crowdPick": "Over 6.0",
+        "fadePick": "Under 6.0",
+        "game": "Vegas vs Utah",
+        "pickCount": 7,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "5-4"
+      }
+    ],
+    "2026-04-28": [
+      {
+        "crowdPick": "Over 6.0",
+        "fadePick": "Under 6.0",
+        "game": "Minnesota vs Dallas",
+        "pickCount": 6,
+        "crowdOutcome": "PUSH",
+        "outcome": "PUSH",
+        "score": "4-2"
+      }
+    ],
+    "2026-04-29": [],
+    "2026-04-30": [],
+    "2026-05-01": [
+      {
+        "crowdPick": "BUF -125",
+        "fadePick": "Boston ML",
+        "game": "Buffalo vs Boston",
+        "pickCount": 4,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "4-1"
+      },
+      {
+        "crowdPick": "Under 5.5",
+        "fadePick": "Over 5.5",
+        "game": "Tampa Bay vs Montreal",
+        "pickCount": 4,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "1-0"
+      }
+    ],
+    "2026-05-02": [],
+    "2026-05-03": [
+      {
+        "crowdPick": "Under 5.0",
+        "fadePick": "Over 5.0",
+        "game": "Montreal vs Tampa Bay",
+        "pickCount": 4,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "2-1"
+      }
+    ],
+    "2026-05-04": [
+      {
+        "crowdPick": "Under 5.5",
+        "fadePick": "Over 5.5",
+        "game": "Philadelphia vs Carolina",
+        "pickCount": 7,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "2-3"
+      }
+    ],
+    "2026-05-05": [],
+    "2026-05-06": [
+      {
+        "crowdPick": "Under 6.5",
+        "fadePick": "Over 6.5",
+        "game": "Anaheim vs Vegas",
+        "pickCount": 4,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "3-1"
+      }
+    ],
+    "2026-05-07": [],
+    "2026-05-08": [],
+    "2026-05-09": [],
+    "2026-05-10": [
+      {
+        "crowdPick": "Under 6.5",
+        "fadePick": "Over 6.5",
+        "game": "Buffalo vs Montreal",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "2-6"
+      }
+    ],
+    "2026-05-11": [],
+    "2026-05-12": [],
+    "2026-05-13": [],
+    "2026-05-14": [],
+    "2026-05-15": [],
+    "2026-05-16": [],
+    "2026-05-17": [],
+    "2026-05-18": [],
+    "2026-05-19": [],
+    "2026-05-20": [],
+    "2026-05-21": [],
+    "2026-05-22": [],
+    "2026-05-23": [],
+    "2026-05-24": [],
+    "2026-05-25": [],
+    "2026-05-26": [],
+    "2026-05-27": [],
+    "2026-05-28": [],
+    "2026-05-29": [
+      {
+        "crowdPick": "Under 6.0",
+        "fadePick": "Over 6.0",
+        "game": "Montreal vs Carolina",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "1-6"
+      }
+    ],
+    "2026-05-30": [],
+    "2026-05-31": [],
+    "2026-06-01": [],
+    "2026-06-02": [],
+    "2026-06-03": [],
+    "2026-06-04": [],
+    "2026-06-05": [],
+    "2026-06-06": [],
+    "2026-06-07": [],
+    "2026-06-08": [],
+    "2026-06-09": [],
+    "2026-06-10": [],
+    "2026-06-11": [],
+    "2026-06-12": [],
+    "2026-06-13": [],
+    "2026-06-14": [],
+    "2026-06-15": [],
+    "2026-06-16": [],
+    "2026-06-17": [],
+    "2026-06-18": [],
+    "2026-06-19": [],
+    "2026-06-20": [],
+    "2026-06-21": [],
+    "2026-06-22": [],
+    "2026-06-23": [],
+    "2026-06-24": [],
+    "2026-06-25": [],
+    "2026-06-26": [],
+    "2026-06-27": [],
+    "2026-06-28": [],
+    "2026-06-29": [],
+    "2026-06-30": [],
+    "2026-07-01": [],
+    "2026-07-02": [],
+    "2026-07-03": [],
+    "2026-07-04": [],
+    "2026-07-05": [],
+    "2026-07-06": [],
+    "2026-07-07": [],
+    "2026-07-08": [],
+    "2026-07-09": [],
+    "2026-07-10": [],
+    "2026-07-11": [],
+    "2026-07-12": [],
+    "2026-07-13": [],
+    "2026-07-14": [],
+    "2026-07-15": [],
+    "2026-07-16": [],
+    "2026-07-17": [],
+    "2026-07-18": [],
+    "2026-07-19": [],
+    "2026-07-20": [],
+    "2026-07-21": [],
+    "2026-07-22": [],
+    "2026-07-23": [],
+    "2026-07-24": [],
+    "2026-07-25": [],
+    "2026-07-26": [],
+    "2026-07-27": [],
+    "2026-07-28": [],
+    "2026-07-29": [],
+    "2026-07-30": [],
+    "2026-07-31": [],
+    "2026-08-01": [],
+    "2026-08-02": [],
+    "2026-08-03": [],
+    "2026-08-04": [],
+    "2026-08-05": [],
+    "2026-08-06": [],
+    "2026-08-07": [],
+    "2026-08-08": [],
+    "2026-08-09": [],
+    "2026-08-10": [],
+    "2026-08-11": [],
+    "2026-08-12": [],
+    "2026-08-13": [],
+    "2026-08-14": [],
+    "2026-08-15": [],
+    "2026-08-16": [],
+    "2026-08-17": [],
+    "2026-08-18": [],
+    "2026-08-19": [],
+    "2026-08-20": [],
+    "2026-08-21": [],
+    "2026-08-22": [],
+    "2026-08-23": [],
+    "2026-08-24": [],
+    "2026-08-25": [],
+    "2026-08-26": [],
+    "2026-08-27": [],
+    "2026-08-28": [],
+    "2026-08-29": [],
+    "2026-08-30": [],
+    "2026-08-31": [],
+    "2026-09-01": [],
+    "2026-09-02": [],
+    "2026-09-03": [],
+    "2026-09-04": [],
+    "2026-09-05": [],
+    "2026-09-06": [],
+    "2026-09-07": [],
+    "2026-09-08": [],
+    "2026-09-09": [],
+    "2026-09-10": [],
+    "2026-09-11": [],
+    "2026-09-12": [],
+    "2026-09-13": [],
+    "2026-09-14": [],
+    "2026-09-15": [],
+    "2026-09-16": [],
+    "2026-09-17": [],
+    "2026-09-18": [],
+    "2026-09-19": [],
+    "2026-09-20": [],
+    "2026-09-21": [],
+    "2026-09-22": [],
+    "2026-09-23": [],
+    "2026-09-24": [],
+    "2026-09-25": [],
+    "2026-09-26": [],
+    "2026-09-27": [],
+    "2026-09-28": [],
+    "2026-09-29": [
+      {
+        "crowdPick": "CAR -130",
+        "fadePick": "Florida ML",
+        "game": "Florida vs Carolina",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "1-0"
+      }
+    ],
+    "2026-09-30": [
+      {
+        "crowdPick": "Over 5.5",
+        "fadePick": "Under 5.5",
+        "game": "NY Islanders vs Toronto",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "1-2"
+      }
+    ],
+    "2026-10-01": [],
+    "2026-10-02": [],
+    "2026-10-03": [],
+    "2026-10-04": [],
+    "2026-10-05": [
+      {
+        "crowdPick": "BOS -102",
+        "fadePick": "Ottawa ML",
+        "game": "Ottawa vs Boston",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "4-1"
+      }
+    ],
+    "2026-10-06": [
+      {
+        "crowdPick": "FLA -125",
+        "fadePick": "Los Angeles ML",
+        "game": "Florida vs Los Angeles",
+        "pickCount": 3,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "2-1"
+      },
+      {
+        "crowdPick": "NJ -130",
+        "fadePick": "Utah ML",
+        "game": "Utah vs New Jersey",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "5-3"
+      }
+    ],
+    "2026-10-07": [],
+    "2026-10-08": [
+      {
+        "crowdPick": "STL -130",
+        "fadePick": "San Jose ML",
+        "game": "San Jose vs St. Louis",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "3-2"
+      },
+      {
+        "crowdPick": "DAL -122",
+        "fadePick": "Buffalo ML",
+        "game": "Dallas vs Buffalo",
+        "pickCount": 3,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "4-0"
+      }
+    ],
+    "2026-10-09": [
+      {
+        "crowdPick": "WIN -125",
+        "fadePick": "Anaheim ML",
+        "game": "Anaheim vs Winnipeg",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "5-1"
+      }
+    ],
+    "2026-10-10": [],
+    "2026-10-11": [],
+    "2026-10-12": [],
+    "2026-10-13": [
+      {
+        "crowdPick": "EDM -120",
+        "fadePick": "Los Angeles ML",
+        "game": "Edmonton vs Los Angeles",
+        "pickCount": 4,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "4-1"
+      },
+      {
+        "crowdPick": "Over 6.5",
+        "fadePick": "Under 6.5",
+        "game": "Edmonton vs Los Angeles",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "4-1"
+      }
+    ],
+    "2026-10-14": [],
+    "2026-10-15": [],
+    "2026-10-16": [],
+    "2026-10-17": [],
+    "2026-10-18": [],
+    "2026-10-19": [],
+    "2026-10-20": [],
+    "2026-10-21": [],
+    "2026-10-22": [],
+    "2026-10-23": [],
+    "2026-10-24": [],
+    "2026-10-25": [
+      {
+        "crowdPick": "Under 5.5",
+        "fadePick": "Over 5.5",
+        "game": "NY Islanders vs Dallas",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "3-6"
+      }
+    ],
+    "2026-10-26": [],
+    "2026-10-27": [
+      {
+        "crowdPick": "Over 6.5",
+        "fadePick": "Under 6.5",
+        "game": "Buffalo vs San Jose",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "2-0"
+      }
+    ],
+    "2026-10-28": [],
+    "2026-10-29": [],
+    "2026-10-30": [
+      {
+        "crowdPick": "SEA -122",
+        "fadePick": "Calgary ML",
+        "game": "Seattle vs Calgary",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "2-6"
+      }
+    ],
+    "2026-10-31": [],
+    "2026-11-01": [
+      {
+        "crowdPick": "OTT -118",
+        "fadePick": "Anaheim ML",
+        "game": "Ottawa vs Anaheim",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "3-6"
+      }
+    ],
+    "2026-11-02": [
+      {
+        "crowdPick": "SJ -125",
+        "fadePick": "Calgary ML",
+        "game": "Calgary vs San Jose",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "2-1"
+      }
+    ],
+    "2026-11-03": [
+      {
+        "crowdPick": "NYR -125",
+        "fadePick": "St. Louis ML",
+        "game": "St. Louis vs NY Rangers",
+        "pickCount": 4,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "1-3"
+      },
+      {
+        "crowdPick": "COL -130",
+        "fadePick": "Columbus ML",
+        "game": "Colorado vs Columbus",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "2-7"
+      }
+    ],
+    "2026-11-04": [],
+    "2026-11-05": [
+      {
+        "crowdPick": "DAL -130",
+        "fadePick": "Columbus ML",
+        "game": "Dallas vs Columbus",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "1-2"
+      }
+    ],
+    "2026-11-06": [
+      {
+        "crowdPick": "CAL -122",
+        "fadePick": "Anaheim ML",
+        "game": "Anaheim vs Calgary",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "5-3"
+      }
+    ],
+    "2026-11-07": [
+      {
+        "crowdPick": "LA -122",
+        "fadePick": "Pittsburgh ML",
+        "game": "Pittsburgh vs Los Angeles",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "5-2"
+      }
+    ],
+    "2026-11-08": [],
+    "2026-11-09": [],
+    "2026-11-10": [
+      {
+        "crowdPick": "LA -130",
+        "fadePick": "Nashville ML",
+        "game": "Nashville vs Los Angeles",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "3-0"
+      }
+    ],
+    "2026-11-11": [],
+    "2026-11-12": [],
+    "2026-11-13": [],
+    "2026-11-14": [
+      {
+        "crowdPick": "OTT -130",
+        "fadePick": "Pittsburgh ML",
+        "game": "Ottawa vs Pittsburgh",
+        "pickCount": 9,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "4-1"
+      },
+      {
+        "crowdPick": "MON -122",
+        "fadePick": "Colorado ML",
+        "game": "Colorado vs Montreal",
+        "pickCount": 4,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "4-1"
+      }
+    ],
+    "2026-11-15": [],
+    "2026-11-16": [],
+    "2026-11-17": [
+      {
+        "crowdPick": "Under 6.5",
+        "fadePick": "Over 6.5",
+        "game": "Nashville vs Minnesota",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "3-7"
+      },
+      {
+        "crowdPick": "SJ -125",
+        "fadePick": "Calgary ML",
+        "game": "Calgary vs San Jose",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "5-2"
+      }
+    ],
+    "2026-11-18": [
+      {
+        "crowdPick": "COL -105",
+        "fadePick": "Utah ML",
+        "game": "Colorado vs Utah",
+        "pickCount": 3,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "1-4"
+      }
+    ],
+    "2026-11-19": [],
+    "2026-11-20": [],
+    "2026-11-21": [
+      {
+        "crowdPick": "NYI -130",
+        "fadePick": "Detroit ML",
+        "game": "NY Islanders vs Detroit",
+        "pickCount": 6,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "3-2"
+      },
+      {
+        "crowdPick": "TOR -118",
+        "fadePick": "Columbus ML",
+        "game": "Columbus vs Toronto",
+        "pickCount": 5,
+        "crowdOutcome": "LOSS",
+        "outcome": "WIN",
+        "score": "4-3"
+      }
+    ],
+    "2026-11-22": [],
+    "2026-11-23": [],
+    "2026-11-24": [],
+    "2026-11-25": [
+      {
+        "crowdPick": "COL -120",
+        "fadePick": "Montreal ML",
+        "game": "Montreal vs Colorado",
+        "pickCount": 4,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "0-6"
+      }
+    ],
+    "2026-11-26": [],
+    "2026-11-27": [
+      {
+        "crowdPick": "FLA -115",
+        "fadePick": "Washington ML",
+        "game": "Florida vs Washington",
+        "pickCount": 4,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "3-2"
+      }
+    ],
+    "2026-11-28": [],
+    "2026-11-29": [],
+    "2026-11-30": [],
+    "2026-12-01": [
+      {
+        "crowdPick": "COL -120",
+        "fadePick": "Boston ML",
+        "game": "Colorado vs Boston",
+        "pickCount": 3,
+        "crowdOutcome": "WIN",
+        "outcome": "LOSS",
+        "score": "6-3"
+      }
+    ],
+    "2026-12-02": []
+  },
   "monthly": {
     "results": [
       {
@@ -321220,7 +322017,7 @@ const SEED_DATA = {
     "totalLosses": 1234
   },
   "meta": {
-    "lastUpdated": "Dec 2, 2026 at 2:05 PM EST"
+    "lastUpdated": "Dec 2, 2026 at 2:10 PM EST"
   }
 };
 
@@ -321474,6 +322271,58 @@ function render() {
   renderPickCountStats();
   renderWinRateChart();
   renderMonthly();
+  renderFades();
+}
+
+// ---- NHL fade tracker (tracking only; keep in sync with update-dashboard.js) ----
+const NHL_CITY = { ANA:'anaheim', BOS:'boston', BUF:'buffalo', CGY:'calgary', CAR:'carolina', CHI:'chicago', COL:'colorado',
+  CLB:'columbus', CBJ:'columbus', DAL:'dallas', DET:'detroit', EDM:'edmonton', FLA:'florida', LA:'los angeles', LAK:'los angeles',
+  MIN:'minnesota', MON:'montreal', MTL:'montreal', NSH:'nashville', NJ:'new jersey', NYI:'islanders', NYR:'rangers', OTT:'ottawa',
+  PHI:'philadelphia', PIT:'pittsburgh', SJ:'san jose', SEA:'seattle', STL:'st. louis', TB:'tampa bay', TOR:'toronto', UTA:'utah',
+  VAN:'vancouver', VGS:'vegas', VGK:'vegas', VEG:'vegas', WAS:'washington', WSH:'washington', WPG:'winnipeg', WIN:'winnipeg',
+  CAL:'calgary' };
+function isFadeCandidate(t) { return t.league === 'NHL' && t.count >= 3 && t.oppositeCount === 0; }
+function fadeLabel(pick, game) {
+  const ou = /^(Over|Under)\s+([\d.]+)$/i.exec(pick || '');
+  if (ou) return (ou[1].toLowerCase() === 'over' ? 'Under ' : 'Over ') + ou[2];
+  const tm = /^([A-Z]{2,5})\s*([+-][\d.]+)$/.exec(pick || '');
+  const parts = (game || '').split(/\s+vs\.?\s+/i);
+  if (tm && parts.length === 2) {
+    const city = NHL_CITY[tm[1]];
+    const idx = city ? parts.findIndex(p => p.toLowerCase().includes(city)) : -1;
+    if (idx >= 0) {
+      const opp = parts[1 - idx], v = parseFloat(tm[2]);
+      return Math.abs(v) >= 100 ? `${opp} ML` : `${opp} ${v > 0 ? '-' : '+'}${Math.abs(v)}`;
+    }
+  }
+  return `Against ${pick}`;
+}
+
+function renderFades() {
+  const tbody = document.getElementById('fadeBody');
+  const empty = document.getElementById('emptyFades');
+  const history = Object.entries(db.fades || {}).flatMap(([d, arr]) => (arr || []).map(f => ({ date: d, ...f })));
+  const w = history.filter(f => f.outcome === 'WIN').length, l = history.filter(f => f.outcome === 'LOSS').length;
+  const pct = (w + l) > 0 ? Math.round(w / (w + l) * 100) : 0;
+  document.getElementById('fadeHeader').innerHTML = `🔄 NHL Fade Tracker` + ((w + l) > 0
+    ? ` <span style="font-size:13px;color:${pct >= 55 ? '#3fb950' : pct >= 50 ? '#d29922' : '#f85149'};font-weight:600;margin-left:8px">${w}W-${l}L (${pct}%)</span>` : '');
+
+  // Pending spots for the selected day (not graded yet)
+  const date = getCurrentDate();
+  const dayRes = (db.days[date]?.results || []).filter(r => pickDateMatchesScrapeDate(r.date, date));
+  const gradedKeys = new Set(history.filter(f => f.date === date).map(f => f.game + '|' + normalizePick(f.crowdPick).key));
+  const pending = buildTally(dayRes).filter(isFadeCandidate)
+    .filter(t => !gradedKeys.has(t.game + '|' + normalizePick(t.pick).key))
+    .map(t => ({ date, crowdPick: t.pick, fadePick: fadeLabel(t.pick, t.game), game: t.game, pickCount: t.count, outcome: 'PENDING' }));
+
+  const rows = [...pending, ...history.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 15)];
+  if (rows.length === 0) { tbody.innerHTML = ''; empty.style.display = 'block'; return; }
+  empty.style.display = 'none';
+  tbody.innerHTML = rows.map(f => {
+    const badge = f.outcome === 'WIN' ? '<span class="badge win">WIN</span>' : f.outcome === 'LOSS' ? '<span class="badge loss">LOSS</span>'
+      : f.outcome === 'PUSH' ? 'PUSH' : '<span style="color:#d29922">Pending</span>';
+    return `<tr><td>${formatDate(f.date)}</td><td>${f.crowdPick} <span style="color:#8b949e;font-size:11px">(${f.pickCount}x)</span></td><td style="font-weight:600">${f.fadePick}</td><td>${f.game}</td><td>${badge}${f.score ? ' <span style="color:#8b949e;font-size:11px">' + f.score + '</span>' : ''}</td></tr>`;
+  }).join('');
 }
 
 // Normalize a pick string to group similar picks (same team/direction, different lines)
@@ -321616,9 +322465,10 @@ function renderPickBars(tally) {
     const hidden = i >= MAX_VISIBLE ? ' style="display:none"' : '';
     const oppositeTag = t.oppositeCount > 0 && !isQualifiedPick(t) ? ` <span style="color:#f85149;font-size:10px;font-weight:600">(${t.oppositeCount} opposite)</span>` : (t.oppositeCount > 0 ? ` <span style="color:#8b949e;font-size:10px">(${t.oppositeCount} opp)</span>` : '');
     const moneyBag = isQualifiedPick(t) ? ' 💰' : '';
+    const fadeTag = isFadeCandidate(t) ? ` <span style="color:#a371f7;font-size:10px;font-weight:600" title="NHL fade tracker (tracking only)">🔄 Fade: ${fadeLabel(t.pick, t.game)}</span>` : '';
     return `<div class="pick-bar pick-bar-item"${hidden}>
       <div>
-        <div class="name"><span class="badge ${t.league.toLowerCase()}" style="font-size:10px;vertical-align:middle;margin-right:4px">${t.league}</span>${t.pick}${moneyBag}${oppositeTag}</div>
+        <div class="name"><span class="badge ${t.league.toLowerCase()}" style="font-size:10px;vertical-align:middle;margin-right:4px">${t.league}</span>${t.pick}${moneyBag}${oppositeTag}${fadeTag}</div>
         <div class="detail">${t.game}${timeStr}</div>
       </div>
       <div class="bar" style="width:${Math.max(t.count/maxCount*120, 8)}px;background:${LEAGUE_COLORS[t.league]||'#58a6ff'}"></div>
