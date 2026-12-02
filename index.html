@@ -258,7 +258,7 @@ tr:hover td { background: #1c2128; }
   <div class="grid-2">
     <div class="panel">
       <h2>📊 Pick Distribution</h2>
-      <p style="font-size:11px;color:#8b949e;margin:-4px 0 10px 0">💰 = Strong consensus, no opposition. 💰 <span style="color:#8b949e">(opp)</span> = Meets criteria, reduce units. <span style="color:#f85149;font-weight:600">Opposite only</span> = Split action, avoid.</p>
+      <p style="font-size:11px;color:#8b949e;margin:-4px 0 10px 0">💰 = Qualifies: 4+ picks, no opposing picks, a top-50 picker, not WNBA/NHL, and not a coin-flip moneyline (-120 or shorter). <span style="color:#f85149;font-weight:600">Opposite</span> = Split action, avoid.</p>
       <div id="pickBars"></div>
     </div>
     <div class="panel">
@@ -318055,16 +318055,7 @@ const SEED_DATA = {
   },
   "outcomes": {
     "2026-04-02": [],
-    "2026-04-03": [
-      {
-        "pick": "ATL -115",
-        "league": "MLB",
-        "game": "Atlanta vs Arizona",
-        "outcome": "WIN",
-        "score": "2-0",
-        "pickCount": 5
-      }
-    ],
+    "2026-04-03": [],
     "2026-04-04": [
       {
         "pick": "Over 139.5",
@@ -318101,14 +318092,6 @@ const SEED_DATA = {
         "pickCount": 5
       },
       {
-        "pick": "CAR -125",
-        "league": "NHL",
-        "game": "Carolina vs Ottawa",
-        "outcome": "LOSS",
-        "score": "3-6",
-        "pickCount": 5
-      },
-      {
         "pick": "PIT -130",
         "league": "MLB",
         "game": "Baltimore vs Pittsburgh",
@@ -318135,14 +318118,6 @@ const SEED_DATA = {
     ],
     "2026-04-06": [
       {
-        "pick": "MIL -115",
-        "league": "MLB",
-        "game": "Milwaukee vs Boston",
-        "outcome": "WIN",
-        "score": "8-6",
-        "pickCount": 5
-      },
-      {
         "pick": "SA -8.5",
         "league": "NBA",
         "game": "Philadelphia vs San Antonio",
@@ -318167,14 +318142,6 @@ const SEED_DATA = {
         "pickCount": 6
       },
       {
-        "pick": "DET -1.5",
-        "league": "NBA",
-        "game": "Detroit vs Orlando",
-        "outcome": "LOSS",
-        "score": "107-123",
-        "pickCount": 6
-      },
-      {
         "pick": "Over 7.5",
         "league": "MLB",
         "game": "Chi. Cubs vs Tampa Bay",
@@ -318185,28 +318152,12 @@ const SEED_DATA = {
     ],
     "2026-04-07": [
       {
-        "pick": "Over 222.5",
-        "league": "NBA",
-        "game": "Oklahoma City vs L.A. Lakers",
-        "outcome": "LOSS",
-        "score": "123-87",
-        "pickCount": 6
-      },
-      {
         "pick": "BOS -4.5",
         "league": "NBA",
         "game": "Charlotte vs Boston",
         "outcome": "WIN",
         "score": "102-113",
         "pickCount": 4
-      },
-      {
-        "pick": "TOR -1.5",
-        "league": "NBA",
-        "game": "Miami vs Toronto",
-        "outcome": "WIN",
-        "score": "95-121",
-        "pickCount": 6
       }
     ],
     "2026-04-08": [
@@ -318241,14 +318192,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "0-3",
         "pickCount": 4
-      },
-      {
-        "pick": "PIT -110",
-        "league": "MLB",
-        "game": "San Diego vs Pittsburgh",
-        "outcome": "LOSS",
-        "score": "8-2",
-        "pickCount": 8
       }
     ],
     "2026-04-09": [
@@ -318322,26 +318265,8 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-04-13": [
-      {
-        "pick": "CLE -120",
-        "league": "MLB",
-        "game": "Cleveland vs St. Louis",
-        "outcome": "WIN",
-        "score": "9-3",
-        "pickCount": 7
-      }
-    ],
-    "2026-04-14": [
-      {
-        "pick": "PHO -3.5",
-        "league": "NBA",
-        "game": "Portland vs Phoenix",
-        "outcome": "LOSS",
-        "score": "114-110",
-        "pickCount": 7
-      }
-    ],
+    "2026-04-13": [],
+    "2026-04-14": [],
     "2026-04-15": [
       {
         "pick": "Over 7.5",
@@ -318350,26 +318275,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "1-2",
         "pickCount": 4
-      },
-      {
-        "pick": "TB -120",
-        "league": "MLB",
-        "game": "Tampa Bay vs Chi. White Sox",
-        "outcome": "WIN",
-        "score": "8-3",
-        "pickCount": 4
       }
     ],
-    "2026-04-16": [
-      {
-        "pick": "SEA -122",
-        "league": "MLB",
-        "game": "Seattle vs San Diego",
-        "outcome": "LOSS",
-        "score": "2-5",
-        "pickCount": 8
-      }
-    ],
+    "2026-04-16": [],
     "2026-04-17": [],
     "2026-04-18": [
       {
@@ -318383,36 +318291,12 @@ const SEED_DATA = {
     ],
     "2026-04-19": [
       {
-        "pick": "SA -10.5",
-        "league": "NBA",
-        "game": "Portland vs San Antonio",
-        "outcome": "WIN",
-        "score": "98-111",
-        "pickCount": 12
-      },
-      {
-        "pick": "SD -125",
-        "league": "MLB",
-        "game": "San Diego vs LA Angels",
-        "outcome": "WIN",
-        "score": "2-1",
-        "pickCount": 14
-      },
-      {
         "pick": "CLE -115",
         "league": "MLB",
         "game": "Baltimore vs Cleveland",
         "outcome": "WIN",
         "score": "4-8",
         "pickCount": 4
-      },
-      {
-        "pick": "Over 212.5",
-        "league": "NBA",
-        "game": "Philadelphia vs Boston",
-        "outcome": "WIN",
-        "score": "91-123",
-        "pickCount": 8
       }
     ],
     "2026-04-20": [
@@ -318423,83 +318307,10 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "5-2",
         "pickCount": 11
-      },
-      {
-        "pick": "NY -5.5",
-        "league": "NBA",
-        "game": "Atlanta vs New York",
-        "outcome": "LOSS",
-        "score": "107-106",
-        "pickCount": 11
-      },
-      {
-        "pick": "TB -125",
-        "league": "MLB",
-        "game": "Cincinnati vs Tampa Bay",
-        "outcome": "LOSS",
-        "score": "6-1",
-        "pickCount": 11
-      },
-      {
-        "pick": "CLE -118",
-        "league": "MLB",
-        "game": "Houston vs Cleveland",
-        "outcome": "LOSS",
-        "score": "9-2",
-        "pickCount": 6
       }
     ],
-    "2026-04-21": [
-      {
-        "pick": "CHC -130",
-        "league": "MLB",
-        "game": "Philadelphia vs Chi. Cubs",
-        "outcome": "WIN",
-        "score": "4-7",
-        "pickCount": 9
-      },
-      {
-        "pick": "KC -130",
-        "league": "MLB",
-        "game": "Baltimore vs Kansas City",
-        "outcome": "WIN",
-        "score": "5-6",
-        "pickCount": 6
-      },
-      {
-        "pick": "Under 5.5",
-        "league": "NHL",
-        "game": "Los Angeles vs Colorado",
-        "outcome": "WIN",
-        "score": "1-2",
-        "pickCount": 7
-      },
-      {
-        "pick": "NYY +105",
-        "league": "MLB",
-        "game": "NY Yankees vs Boston",
-        "outcome": "WIN",
-        "score": "4-0",
-        "pickCount": 5
-      }
-    ],
+    "2026-04-21": [],
     "2026-04-22": [
-      {
-        "pick": "PIT -115",
-        "league": "MLB",
-        "game": "Pittsburgh vs Texas",
-        "outcome": "WIN",
-        "score": "8-4",
-        "pickCount": 5
-      },
-      {
-        "pick": "MIN -124",
-        "league": "NHL",
-        "game": "Dallas vs Minnesota",
-        "outcome": "LOSS",
-        "score": "4-3",
-        "pickCount": 13
-      },
       {
         "pick": "Over 9.5",
         "league": "MLB",
@@ -318528,22 +318339,6 @@ const SEED_DATA = {
         "pickCount": 5
       },
       {
-        "pick": "Under 220.5",
-        "league": "NBA",
-        "game": "San Antonio vs Portland",
-        "outcome": "LOSS",
-        "score": "120-108",
-        "pickCount": 7
-      },
-      {
-        "pick": "LAA -108",
-        "league": "MLB",
-        "game": "LA Angels vs Kansas City",
-        "outcome": "LOSS",
-        "score": "3-6",
-        "pickCount": 4
-      },
-      {
         "pick": "LAL +9.5",
         "league": "NBA",
         "game": "L.A. Lakers vs Houston",
@@ -318570,59 +318365,10 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "9-11",
         "pickCount": 8
-      },
-      {
-        "pick": "Under 6.0",
-        "league": "NHL",
-        "game": "Buffalo vs Boston",
-        "outcome": "LOSS",
-        "score": "6-1",
-        "pickCount": 8
-      },
-      {
-        "pick": "CLE -3.5",
-        "league": "NBA",
-        "game": "Cleveland vs Toronto",
-        "outcome": "LOSS",
-        "score": "89-93",
-        "pickCount": 7
       }
     ],
-    "2026-04-27": [
-      {
-        "pick": "SEA -120",
-        "league": "MLB",
-        "game": "Seattle vs Minnesota",
-        "outcome": "LOSS",
-        "score": "4-11",
-        "pickCount": 13
-      },
-      {
-        "pick": "SD -105",
-        "league": "MLB",
-        "game": "Chi. Cubs vs San Diego",
-        "outcome": "WIN",
-        "score": "7-9",
-        "pickCount": 13
-      },
-      {
-        "pick": "Under 9.5",
-        "league": "MLB",
-        "game": "Boston vs Toronto",
-        "outcome": "WIN",
-        "score": "5-0",
-        "pickCount": 7
-      }
-    ],
+    "2026-04-27": [],
     "2026-04-28": [
-      {
-        "pick": "Over 6.0",
-        "league": "NHL",
-        "game": "Minnesota vs Dallas",
-        "outcome": "PUSH",
-        "score": "4-2",
-        "pickCount": 6
-      },
       {
         "pick": "MIL -130",
         "league": "MLB",
@@ -318632,47 +318378,15 @@ const SEED_DATA = {
         "pickCount": 5
       },
       {
-        "pick": "NYY -120",
-        "league": "MLB",
-        "game": "NY Yankees vs Texas",
-        "outcome": "WIN",
-        "score": "3-2",
-        "pickCount": 6
-      },
-      {
         "pick": "Over 7.5",
         "league": "MLB",
         "game": "Seattle vs Minnesota",
         "outcome": "WIN",
         "score": "7-1",
         "pickCount": 4
-      },
-      {
-        "pick": "ATL +6.5",
-        "league": "NBA",
-        "game": "Atlanta vs New York",
-        "outcome": "LOSS",
-        "score": "97-126",
-        "pickCount": 9
       }
     ],
     "2026-04-29": [
-      {
-        "pick": "MIL -120",
-        "league": "MLB",
-        "game": "Arizona vs Milwaukee",
-        "outcome": "LOSS",
-        "score": "6-2",
-        "pickCount": 7
-      },
-      {
-        "pick": "LAL +5.5",
-        "league": "NBA",
-        "game": "Houston vs L.A. Lakers",
-        "outcome": "LOSS",
-        "score": "99-93",
-        "pickCount": 8
-      },
       {
         "pick": "Over 7.5",
         "league": "MLB",
@@ -318688,14 +318402,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "99-93",
         "pickCount": 5
-      },
-      {
-        "pick": "CHW +102",
-        "league": "MLB",
-        "game": "LA Angels vs Chi. White Sox",
-        "outcome": "WIN",
-        "score": "2-3",
-        "pickCount": 5
       }
     ],
     "2026-04-30": [
@@ -318706,73 +318412,9 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "3-6",
         "pickCount": 12
-      },
-      {
-        "pick": "ATL -116",
-        "league": "MLB",
-        "game": "Detroit vs Atlanta",
-        "outcome": "LOSS",
-        "score": "5-2",
-        "pickCount": 9
       }
     ],
     "2026-05-01": [
-      {
-        "pick": "PHI -126",
-        "league": "MLB",
-        "game": "Philadelphia vs Miami",
-        "outcome": "WIN",
-        "score": "6-5",
-        "pickCount": 8
-      },
-      {
-        "pick": "Under 5.5",
-        "league": "NHL",
-        "game": "Tampa Bay vs Montreal",
-        "outcome": "WIN",
-        "score": "1-0",
-        "pickCount": 4
-      },
-      {
-        "pick": "LAL +3.5",
-        "league": "NBA",
-        "game": "L.A. Lakers vs Houston",
-        "outcome": "WIN",
-        "score": "98-78",
-        "pickCount": 6
-      },
-      {
-        "pick": "BUF -125",
-        "league": "NHL",
-        "game": "Buffalo vs Boston",
-        "outcome": "WIN",
-        "score": "4-1",
-        "pickCount": 4
-      },
-      {
-        "pick": "TOR -106",
-        "league": "MLB",
-        "game": "Toronto vs Minnesota",
-        "outcome": "WIN",
-        "score": "7-3",
-        "pickCount": 7
-      },
-      {
-        "pick": "TOR +4.5",
-        "league": "NBA",
-        "game": "Cleveland vs Toronto",
-        "outcome": "WIN",
-        "score": "110-112",
-        "pickCount": 9
-      },
-      {
-        "pick": "BOS -116",
-        "league": "MLB",
-        "game": "Houston vs Boston",
-        "outcome": "WIN",
-        "score": "1-3",
-        "pickCount": 7
-      },
       {
         "pick": "Over 7.5",
         "league": "MLB",
@@ -318782,24 +318424,7 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-05-02": [
-      {
-        "pick": "NYM -130",
-        "league": "MLB",
-        "game": "NY Mets vs LA Angels",
-        "outcome": "LOSS",
-        "score": "3-4",
-        "pickCount": 9
-      },
-      {
-        "pick": "DET -130",
-        "league": "MLB",
-        "game": "Texas vs Detroit",
-        "outcome": "WIN",
-        "score": "1-5",
-        "pickCount": 10
-      }
-    ],
+    "2026-05-02": [],
     "2026-05-03": [
       {
         "pick": "TOR +7.5",
@@ -318818,30 +318443,6 @@ const SEED_DATA = {
         "pickCount": 6
       },
       {
-        "pick": "Under 5.0",
-        "league": "NHL",
-        "game": "Montreal vs Tampa Bay",
-        "outcome": "WIN",
-        "score": "2-1",
-        "pickCount": 4
-      },
-      {
-        "pick": "DET -118",
-        "league": "MLB",
-        "game": "Texas vs Detroit",
-        "outcome": "WIN",
-        "score": "1-7",
-        "pickCount": 4
-      },
-      {
-        "pick": "CLE -120",
-        "league": "MLB",
-        "game": "Cleveland vs Athletics",
-        "outcome": "LOSS",
-        "score": "1-7",
-        "pickCount": 6
-      },
-      {
         "pick": "TB -126",
         "league": "MLB",
         "game": "San Francisco vs Tampa Bay",
@@ -318852,14 +318453,6 @@ const SEED_DATA = {
     ],
     "2026-05-04": [
       {
-        "pick": "MIL -130",
-        "league": "MLB",
-        "game": "Milwaukee vs St. Louis",
-        "outcome": "LOSS",
-        "score": "3-6",
-        "pickCount": 6
-      },
-      {
         "pick": "Over 200.5",
         "league": "NBA",
         "game": "Philadelphia vs New York",
@@ -318868,44 +318461,12 @@ const SEED_DATA = {
         "pickCount": 5
       },
       {
-        "pick": "Under 5.5",
-        "league": "NHL",
-        "game": "Philadelphia vs Carolina",
-        "outcome": "WIN",
-        "score": "2-3",
-        "pickCount": 7
-      },
-      {
         "pick": "Under 7.5",
         "league": "MLB",
         "game": "Chi. White Sox vs LA Angels",
         "outcome": "WIN",
         "score": "6-0",
         "pickCount": 4
-      },
-      {
-        "pick": "MIN +13.5",
-        "league": "NBA",
-        "game": "Minnesota vs San Antonio",
-        "outcome": "WIN",
-        "score": "104-102",
-        "pickCount": 7
-      },
-      {
-        "pick": "KC -124",
-        "league": "MLB",
-        "game": "Cleveland vs Kansas City",
-        "outcome": "WIN",
-        "score": "2-6",
-        "pickCount": 12
-      },
-      {
-        "pick": "TB -120",
-        "league": "MLB",
-        "game": "Toronto vs Tampa Bay",
-        "outcome": "WIN",
-        "score": "1-5",
-        "pickCount": 8
       }
     ],
     "2026-05-05": [
@@ -318918,28 +318479,12 @@ const SEED_DATA = {
         "pickCount": 6
       },
       {
-        "pick": "CLE -118",
-        "league": "MLB",
-        "game": "Cleveland vs Kansas City",
-        "outcome": "LOSS",
-        "score": "3-5",
-        "pickCount": 9
-      },
-      {
         "pick": "TB -130",
         "league": "MLB",
         "game": "Toronto vs Tampa Bay",
         "outcome": "WIN",
         "score": "3-4",
         "pickCount": 5
-      },
-      {
-        "pick": "NYY -130",
-        "league": "MLB",
-        "game": "Texas vs NY Yankees",
-        "outcome": "WIN",
-        "score": "4-7",
-        "pickCount": 6
       }
     ],
     "2026-05-06": [
@@ -319014,55 +318559,15 @@ const SEED_DATA = {
     ],
     "2026-05-09": [
       {
-        "pick": "OKC -8.5",
-        "league": "NBA",
-        "game": "Oklahoma City vs L.A. Lakers",
-        "outcome": "WIN",
-        "score": "131-108",
-        "pickCount": 7
-      },
-      {
         "pick": "Over 211.5",
         "league": "NBA",
         "game": "Oklahoma City vs L.A. Lakers",
         "outcome": "WIN",
         "score": "131-108",
         "pickCount": 7
-      },
-      {
-        "pick": "NYM -116",
-        "league": "MLB",
-        "game": "NY Mets vs Arizona",
-        "outcome": "LOSS",
-        "score": "1-2",
-        "pickCount": 9
       }
     ],
     "2026-05-10": [
-      {
-        "pick": "Under 6.0",
-        "league": "NHL",
-        "game": "Buffalo vs Montreal",
-        "outcome": "LOSS",
-        "score": "2-6",
-        "pickCount": 4
-      },
-      {
-        "pick": "NY -1.5",
-        "league": "NBA",
-        "game": "New York vs Philadelphia",
-        "outcome": "WIN",
-        "score": "144-114",
-        "pickCount": 7
-      },
-      {
-        "pick": "TEX -130",
-        "league": "MLB",
-        "game": "Chi. Cubs vs Texas",
-        "outcome": "WIN",
-        "score": "0-3",
-        "pickCount": 7
-      },
       {
         "pick": "NYY -116",
         "league": "MLB",
@@ -319074,28 +318579,12 @@ const SEED_DATA = {
     ],
     "2026-05-11": [
       {
-        "pick": "Over 212.5",
-        "league": "NBA",
-        "game": "Detroit vs Cleveland",
-        "outcome": "WIN",
-        "score": "103-112",
-        "pickCount": 11
-      },
-      {
         "pick": "Under 9.0",
         "league": "MLB",
         "game": "San Francisco vs LA Dodgers",
         "outcome": "LOSS",
         "score": "9-3",
         "pickCount": 4
-      },
-      {
-        "pick": "Under 8.5",
-        "league": "MLB",
-        "game": "Seattle vs Houston",
-        "outcome": "WIN",
-        "score": "3-1",
-        "pickCount": 6
       }
     ],
     "2026-05-12": [
@@ -319132,57 +318621,8 @@ const SEED_DATA = {
         "pickCount": 5
       }
     ],
-    "2026-05-13": [
-      {
-        "pick": "SEA -124",
-        "league": "MLB",
-        "game": "Seattle vs Houston",
-        "outcome": "LOSS",
-        "score": "3-4",
-        "pickCount": 6
-      },
-      {
-        "pick": "Over 211.5",
-        "league": "NBA",
-        "game": "Cleveland vs Detroit",
-        "outcome": "WIN",
-        "score": "117-113",
-        "pickCount": 11
-      }
-    ],
+    "2026-05-13": [],
     "2026-05-14": [
-      {
-        "pick": "Under 7.5",
-        "league": "MLB",
-        "game": "Chi. Cubs vs Atlanta",
-        "outcome": "WIN",
-        "score": "2-0",
-        "pickCount": 6
-      },
-      {
-        "pick": "Over 176.5",
-        "league": "WNBA",
-        "game": "New York vs Portland",
-        "outcome": "WIN",
-        "score": "100-82",
-        "pickCount": 4
-      },
-      {
-        "pick": "STL -104",
-        "league": "MLB",
-        "game": "St. Louis vs Athletics",
-        "outcome": "WIN",
-        "score": "5-4",
-        "pickCount": 6
-      },
-      {
-        "pick": "Over 7.5",
-        "league": "MLB",
-        "game": "San Diego vs Milwaukee",
-        "outcome": "WIN",
-        "score": "1-7",
-        "pickCount": 6
-      },
       {
         "pick": "Under 8.5",
         "league": "MLB",
@@ -319202,27 +318642,11 @@ const SEED_DATA = {
         "pickCount": 5
       },
       {
-        "pick": "HOU -104",
-        "league": "MLB",
-        "game": "Texas vs Houston",
-        "outcome": "WIN",
-        "score": "0-2",
-        "pickCount": 6
-      },
-      {
         "pick": "PIT -130",
         "league": "MLB",
         "game": "Philadelphia vs Pittsburgh",
         "outcome": "LOSS",
         "score": "11-9",
-        "pickCount": 5
-      },
-      {
-        "pick": "TOR -120",
-        "league": "MLB",
-        "game": "Toronto vs Detroit",
-        "outcome": "LOSS",
-        "score": "2-3",
         "pickCount": 5
       },
       {
@@ -319232,14 +318656,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "115-94",
         "pickCount": 5
-      },
-      {
-        "pick": "TB -118",
-        "league": "MLB",
-        "game": "Miami vs Tampa Bay",
-        "outcome": "WIN",
-        "score": "2-7",
-        "pickCount": 4
       }
     ],
     "2026-05-16": [
@@ -319250,41 +318666,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "3-6",
         "pickCount": 7
-      },
-      {
-        "pick": "BAL -108",
-        "league": "MLB",
-        "game": "Baltimore vs Washington",
-        "outcome": "LOSS",
-        "score": "3-13",
-        "pickCount": 6
-      },
-      {
-        "pick": "STL -120",
-        "league": "MLB",
-        "game": "Kansas City vs St. Louis",
-        "outcome": "WIN",
-        "score": "2-4",
-        "pickCount": 4
       }
     ],
     "2026-05-17": [
-      {
-        "pick": "Over 205.5",
-        "league": "NBA",
-        "game": "Cleveland vs Detroit",
-        "outcome": "WIN",
-        "score": "125-94",
-        "pickCount": 14
-      },
-      {
-        "pick": "TOR +8.5",
-        "league": "WNBA",
-        "game": "Toronto vs Los Angeles",
-        "outcome": "WIN",
-        "score": "106-96",
-        "pickCount": 4
-      },
       {
         "pick": "TOR -126",
         "league": "MLB",
@@ -319328,33 +318712,9 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "10-0",
         "pickCount": 6
-      },
-      {
-        "pick": "MIL -116",
-        "league": "MLB",
-        "game": "Milwaukee vs Chi. Cubs",
-        "outcome": "WIN",
-        "score": "5-2",
-        "pickCount": 9
       }
     ],
     "2026-05-20": [
-      {
-        "pick": "Over 215.5",
-        "league": "NBA",
-        "game": "San Antonio vs Oklahoma City",
-        "outcome": "WIN",
-        "score": "113-122",
-        "pickCount": 7
-      },
-      {
-        "pick": "STL -118",
-        "league": "MLB",
-        "game": "Pittsburgh vs St. Louis",
-        "outcome": "LOSS",
-        "score": "7-0",
-        "pickCount": 6
-      },
       {
         "pick": "CLE -122",
         "league": "MLB",
@@ -319372,33 +318732,8 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-05-21": [
-      {
-        "pick": "Over 214.5",
-        "league": "NBA",
-        "game": "Cleveland vs New York",
-        "outcome": "LOSS",
-        "score": "93-109",
-        "pickCount": 8
-      }
-    ],
+    "2026-05-21": [],
     "2026-05-22": [
-      {
-        "pick": "CHW -112",
-        "league": "MLB",
-        "game": "Chi. White Sox vs San Francisco",
-        "outcome": "WIN",
-        "score": "9-4",
-        "pickCount": 7
-      },
-      {
-        "pick": "Over 215.5",
-        "league": "NBA",
-        "game": "Oklahoma City vs San Antonio",
-        "outcome": "WIN",
-        "score": "123-108",
-        "pickCount": 11
-      },
       {
         "pick": "Under 7.5",
         "league": "MLB",
@@ -319406,33 +318741,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "9-4",
         "pickCount": 4
-      },
-      {
-        "pick": "NYM -122",
-        "league": "MLB",
-        "game": "NY Mets vs Miami",
-        "outcome": "LOSS",
-        "score": "1-2",
-        "pickCount": 7
       }
     ],
     "2026-05-23": [
-      {
-        "pick": "Over 214.5",
-        "league": "NBA",
-        "game": "New York vs Cleveland",
-        "outcome": "WIN",
-        "score": "121-108",
-        "pickCount": 9
-      },
-      {
-        "pick": "CLE -3.5",
-        "league": "NBA",
-        "game": "New York vs Cleveland",
-        "outcome": "LOSS",
-        "score": "121-108",
-        "pickCount": 7
-      },
       {
         "pick": "LAD -126",
         "league": "MLB",
@@ -319440,14 +318751,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "11-3",
         "pickCount": 16
-      },
-      {
-        "pick": "Over 6.0",
-        "league": "NHL",
-        "game": "Montreal vs Carolina",
-        "outcome": "LOSS",
-        "score": "2-3",
-        "pickCount": 10
       }
     ],
     "2026-05-24": [
@@ -319458,14 +318761,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "82-103",
         "pickCount": 12
-      },
-      {
-        "pick": "BAL -118",
-        "league": "MLB",
-        "game": "Detroit vs Baltimore",
-        "outcome": "WIN",
-        "score": "3-5",
-        "pickCount": 15
       },
       {
         "pick": "LAA -118",
@@ -319492,33 +318787,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "3-5",
         "pickCount": 4
-      },
-      {
-        "pick": "Over 217.5",
-        "league": "NBA",
-        "game": "New York vs Cleveland",
-        "outcome": "WIN",
-        "score": "130-93",
-        "pickCount": 7
-      },
-      {
-        "pick": "TEX -126",
-        "league": "MLB",
-        "game": "Houston vs Texas",
-        "outcome": "LOSS",
-        "score": "9-0",
-        "pickCount": 12
       }
     ],
     "2026-05-26": [
-      {
-        "pick": "OKC -4.5",
-        "league": "NBA",
-        "game": "San Antonio vs Oklahoma City",
-        "outcome": "WIN",
-        "score": "114-127",
-        "pickCount": 8
-      },
       {
         "pick": "Over 216.5",
         "league": "NBA",
@@ -319526,38 +318797,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "114-127",
         "pickCount": 6
-      },
-      {
-        "pick": "SD -118",
-        "league": "MLB",
-        "game": "Philadelphia vs San Diego",
-        "outcome": "LOSS",
-        "score": "4-3",
-        "pickCount": 7
-      },
-      {
-        "pick": "MIN -116",
-        "league": "MLB",
-        "game": "Minnesota vs Chi. White Sox",
-        "outcome": "WIN",
-        "score": "5-3",
-        "pickCount": 5
-      },
-      {
-        "pick": "AZ -106",
-        "league": "MLB",
-        "game": "Arizona vs San Francisco",
-        "outcome": "WIN",
-        "score": "7-5",
-        "pickCount": 5
-      },
-      {
-        "pick": "CIN -118",
-        "league": "MLB",
-        "game": "Cincinnati vs NY Mets",
-        "outcome": "WIN",
-        "score": "7-2",
-        "pickCount": 4
       }
     ],
     "2026-05-27": [
@@ -319568,30 +318807,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "3-2",
         "pickCount": 14
-      },
-      {
-        "pick": "TB -108",
-        "league": "MLB",
-        "game": "Tampa Bay vs Baltimore",
-        "outcome": "LOSS",
-        "score": "2-11",
-        "pickCount": 4
-      },
-      {
-        "pick": "ATL -106",
-        "league": "MLB",
-        "game": "Atlanta vs Boston",
-        "outcome": "LOSS",
-        "score": "0-8",
-        "pickCount": 5
-      },
-      {
-        "pick": "Over 7.5",
-        "league": "MLB",
-        "game": "Miami vs Toronto",
-        "outcome": "LOSS",
-        "score": "1-2",
-        "pickCount": 7
       }
     ],
     "2026-05-28": [
@@ -319602,67 +318817,10 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "5-1",
         "pickCount": 5
-      },
-      {
-        "pick": "BAL -126",
-        "league": "MLB",
-        "game": "Toronto vs Baltimore",
-        "outcome": "LOSS",
-        "score": "2-1",
-        "pickCount": 15
-      },
-      {
-        "pick": "CHW -130",
-        "league": "MLB",
-        "game": "Minnesota vs Chi. White Sox",
-        "outcome": "WIN",
-        "score": "2-6",
-        "pickCount": 4
-      },
-      {
-        "pick": "DET -130",
-        "league": "MLB",
-        "game": "LA Angels vs Detroit",
-        "outcome": "LOSS",
-        "score": "7-1",
-        "pickCount": 7
       }
     ],
-    "2026-05-29": [
-      {
-        "pick": "Under 6.0",
-        "league": "NHL",
-        "game": "Montreal vs Carolina",
-        "outcome": "LOSS",
-        "score": "1-6",
-        "pickCount": 4
-      },
-      {
-        "pick": "MIL -116",
-        "league": "MLB",
-        "game": "Milwaukee vs Houston",
-        "outcome": "WIN",
-        "score": "5-4",
-        "pickCount": 8
-      },
-      {
-        "pick": "SD -116",
-        "league": "MLB",
-        "game": "San Diego vs Washington",
-        "outcome": "WIN",
-        "score": "7-5",
-        "pickCount": 8
-      }
-    ],
+    "2026-05-29": [],
     "2026-05-30": [
-      {
-        "pick": "Over 212.5",
-        "league": "NBA",
-        "game": "San Antonio vs Oklahoma City",
-        "outcome": "WIN",
-        "score": "111-103",
-        "pickCount": 14
-      },
       {
         "pick": "TEX -124",
         "league": "MLB",
@@ -319698,14 +318856,6 @@ const SEED_DATA = {
     ],
     "2026-05-31": [
       {
-        "pick": "STL -116",
-        "league": "MLB",
-        "game": "Chi. Cubs vs St. Louis",
-        "outcome": "WIN",
-        "score": "1-5",
-        "pickCount": 8
-      },
-      {
         "pick": "SF -122",
         "league": "MLB",
         "game": "San Francisco vs Colorado",
@@ -319716,14 +318866,6 @@ const SEED_DATA = {
     ],
     "2026-06-01": [
       {
-        "pick": "MIN -2.5",
-        "league": "WNBA",
-        "game": "Minnesota vs Phoenix",
-        "outcome": "WIN",
-        "score": "111-77",
-        "pickCount": 8
-      },
-      {
         "pick": "TEX -124",
         "league": "MLB",
         "game": "Texas vs St. Louis",
@@ -319733,38 +318875,6 @@ const SEED_DATA = {
       }
     ],
     "2026-06-02": [
-      {
-        "pick": "TEX -112",
-        "league": "MLB",
-        "game": "Texas vs St. Louis",
-        "outcome": "WIN",
-        "score": "7-4",
-        "pickCount": 5
-      },
-      {
-        "pick": "LAD -112",
-        "league": "MLB",
-        "game": "LA Dodgers vs Arizona",
-        "outcome": "WIN",
-        "score": "6-5",
-        "pickCount": 6
-      },
-      {
-        "pick": "CHW -120",
-        "league": "MLB",
-        "game": "Chi. White Sox vs Minnesota",
-        "outcome": "LOSS",
-        "score": "4-6",
-        "pickCount": 5
-      },
-      {
-        "pick": "CHC -118",
-        "league": "MLB",
-        "game": "Athletics vs Chi. Cubs",
-        "outcome": "LOSS",
-        "score": "2-1",
-        "pickCount": 7
-      },
       {
         "pick": "ATL -126",
         "league": "MLB",
@@ -319782,22 +318892,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "5-4",
         "pickCount": 10
-      },
-      {
-        "pick": "Over 218.5",
-        "league": "NBA",
-        "game": "New York vs San Antonio",
-        "outcome": "LOSS",
-        "score": "105-95",
-        "pickCount": 10
-      },
-      {
-        "pick": "Over 8.5",
-        "league": "MLB",
-        "game": "Toronto vs Atlanta",
-        "outcome": "WIN",
-        "score": "3-7",
-        "pickCount": 8
       },
       {
         "pick": "Under 7.5",
@@ -319818,39 +318912,15 @@ const SEED_DATA = {
         "pickCount": 8
       },
       {
-        "pick": "Over 6.0",
-        "league": "NHL",
-        "game": "Vegas vs Carolina",
-        "outcome": "WIN",
-        "score": "3-4",
-        "pickCount": 9
-      },
-      {
         "pick": "Over 7.5",
         "league": "MLB",
         "game": "Toronto vs Atlanta",
         "outcome": "WIN",
         "score": "7-2",
         "pickCount": 9
-      },
-      {
-        "pick": "Over 173.5",
-        "league": "WNBA",
-        "game": "Atlanta vs Indiana",
-        "outcome": "LOSS",
-        "score": "71-83",
-        "pickCount": 4
       }
     ],
     "2026-06-05": [
-      {
-        "pick": "PDX -3.5",
-        "league": "WNBA",
-        "game": "Phoenix vs Portland",
-        "outcome": "LOSS",
-        "score": "78-72",
-        "pickCount": 5
-      },
       {
         "pick": "Over 216.5",
         "league": "NBA",
@@ -319868,14 +318938,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "6-3",
         "pickCount": 6
-      },
-      {
-        "pick": "ATL -116",
-        "league": "MLB",
-        "game": "Pittsburgh vs Atlanta",
-        "outcome": "WIN",
-        "score": "3-6",
-        "pickCount": 7
       },
       {
         "pick": "Over 7.5",
@@ -319902,24 +318964,7 @@ const SEED_DATA = {
         "pickCount": 8
       }
     ],
-    "2026-06-07": [
-      {
-        "pick": "CHC -118",
-        "league": "MLB",
-        "game": "San Francisco vs Chi. Cubs",
-        "outcome": "LOSS",
-        "score": "2-1",
-        "pickCount": 7
-      },
-      {
-        "pick": "HOU -108",
-        "league": "MLB",
-        "game": "Athletics vs Houston",
-        "outcome": "LOSS",
-        "score": "5-0",
-        "pickCount": 7
-      }
-    ],
+    "2026-06-07": [],
     "2026-06-08": [
       {
         "pick": "Over 215.5",
@@ -319932,22 +318977,6 @@ const SEED_DATA = {
     ],
     "2026-06-09": [
       {
-        "pick": "Over 6.5",
-        "league": "NHL",
-        "game": "Carolina vs Vegas",
-        "outcome": "WIN",
-        "score": "5-3",
-        "pickCount": 10
-      },
-      {
-        "pick": "PHI -112",
-        "league": "MLB",
-        "game": "Philadelphia vs Toronto",
-        "outcome": "LOSS",
-        "score": "2-3",
-        "pickCount": 4
-      },
-      {
         "pick": "Over 7.5",
         "league": "MLB",
         "game": "Arizona vs Miami",
@@ -319958,14 +318987,6 @@ const SEED_DATA = {
     ],
     "2026-06-10": [
       {
-        "pick": "Over 216.5",
-        "league": "NBA",
-        "game": "San Antonio vs New York",
-        "outcome": "LOSS",
-        "score": "106-107",
-        "pickCount": 9
-      },
-      {
         "pick": "Under 8.5",
         "league": "MLB",
         "game": "St. Louis vs NY Mets",
@@ -319975,33 +318996,8 @@ const SEED_DATA = {
       }
     ],
     "2026-06-11": [],
-    "2026-06-12": [
-      {
-        "pick": "TOR -112",
-        "league": "MLB",
-        "game": "NY Yankees vs Toronto",
-        "outcome": "WIN",
-        "score": "5-8",
-        "pickCount": 4
-      },
-      {
-        "pick": "CLE -120",
-        "league": "MLB",
-        "game": "Detroit vs Cleveland",
-        "outcome": "WIN",
-        "score": "2-3",
-        "pickCount": 7
-      }
-    ],
+    "2026-06-12": [],
     "2026-06-13": [
-      {
-        "pick": "WAS -118",
-        "league": "MLB",
-        "game": "Seattle vs Washington",
-        "outcome": "WIN",
-        "score": "3-8",
-        "pickCount": 5
-      },
       {
         "pick": "CHC -122",
         "league": "MLB",
@@ -320019,14 +319015,6 @@ const SEED_DATA = {
         "pickCount": 7
       },
       {
-        "pick": "NYY -126",
-        "league": "MLB",
-        "game": "NY Yankees vs Toronto",
-        "outcome": "WIN",
-        "score": "3-1",
-        "pickCount": 7
-      },
-      {
         "pick": "SSK +17.5",
         "league": "CFL",
         "game": "BC vs Saskatchewan",
@@ -320035,32 +319023,7 @@ const SEED_DATA = {
         "pickCount": 6
       }
     ],
-    "2026-06-14": [
-      {
-        "pick": "TB -120",
-        "league": "MLB",
-        "game": "Tampa Bay vs LA Angels",
-        "outcome": "WIN",
-        "score": "8-3",
-        "pickCount": 4
-      },
-      {
-        "pick": "NYY -120",
-        "league": "MLB",
-        "game": "NY Yankees vs Toronto",
-        "outcome": "WIN",
-        "score": "8-3",
-        "pickCount": 7
-      },
-      {
-        "pick": "PHI -120",
-        "league": "MLB",
-        "game": "Philadelphia vs Milwaukee",
-        "outcome": "LOSS",
-        "score": "0-4",
-        "pickCount": 6
-      }
-    ],
+    "2026-06-14": [],
     "2026-06-15": [
       {
         "pick": "ATH -122",
@@ -320095,34 +319058,9 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "0-1",
         "pickCount": 6
-      },
-      {
-        "pick": "TOR -118",
-        "league": "MLB",
-        "game": "Toronto vs Boston",
-        "outcome": "WIN",
-        "score": "6-1",
-        "pickCount": 10
       }
     ],
-    "2026-06-17": [
-      {
-        "pick": "MIL -118",
-        "league": "MLB",
-        "game": "Cleveland vs Milwaukee",
-        "outcome": "WIN",
-        "score": "4-9",
-        "pickCount": 12
-      },
-      {
-        "pick": "BOS -126",
-        "league": "MLB",
-        "game": "Toronto vs Boston",
-        "outcome": "LOSS",
-        "score": "3-0",
-        "pickCount": 9
-      }
-    ],
+    "2026-06-17": [],
     "2026-06-18": [
       {
         "pick": "Over 9.5",
@@ -320151,36 +319089,12 @@ const SEED_DATA = {
         "pickCount": 6
       },
       {
-        "pick": "STL -118",
-        "league": "MLB",
-        "game": "St. Louis vs Kansas City",
-        "outcome": "LOSS",
-        "score": "5-6",
-        "pickCount": 7
-      },
-      {
         "pick": "PIT -130",
         "league": "MLB",
         "game": "Pittsburgh vs Colorado",
         "outcome": "LOSS",
         "score": "3-4",
         "pickCount": 7
-      },
-      {
-        "pick": "MIN -2.5",
-        "league": "WNBA",
-        "game": "Minnesota vs Golden State",
-        "outcome": "WIN",
-        "score": "81-75",
-        "pickCount": 7
-      },
-      {
-        "pick": "MIA -130",
-        "league": "MLB",
-        "game": "San Francisco vs Miami",
-        "outcome": "WIN",
-        "score": "3-4",
-        "pickCount": 8
       },
       {
         "pick": "Under 7.5",
@@ -320192,22 +319106,6 @@ const SEED_DATA = {
       }
     ],
     "2026-06-20": [
-      {
-        "pick": "AZ -130",
-        "league": "MLB",
-        "game": "Minnesota vs Arizona",
-        "outcome": "LOSS",
-        "score": "16-8",
-        "pickCount": 20
-      },
-      {
-        "pick": "TB -116",
-        "league": "MLB",
-        "game": "Washington vs Tampa Bay",
-        "outcome": "LOSS",
-        "score": "4-3",
-        "pickCount": 4
-      },
       {
         "pick": "Under 7.5",
         "league": "MLB",
@@ -320229,14 +319127,6 @@ const SEED_DATA = {
     ],
     "2026-06-22": [
       {
-        "pick": "CLE -112",
-        "league": "MLB",
-        "game": "Cleveland vs Chi. White Sox",
-        "outcome": "LOSS",
-        "score": "5-6",
-        "pickCount": 6
-      },
-      {
         "pick": "Over 7.5",
         "league": "MLB",
         "game": "Houston vs Toronto",
@@ -320253,41 +319143,9 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "9-6",
         "pickCount": 4
-      },
-      {
-        "pick": "LV -2.5",
-        "league": "WNBA",
-        "game": "New York vs Las Vegas",
-        "outcome": "LOSS",
-        "score": "87-76",
-        "pickCount": 8
-      },
-      {
-        "pick": "CLE -114",
-        "league": "MLB",
-        "game": "Cleveland vs Chi. White Sox",
-        "outcome": "LOSS",
-        "score": "1-2",
-        "pickCount": 4
-      },
-      {
-        "pick": "NYY -115",
-        "league": "MLB",
-        "game": "NY Yankees vs Detroit",
-        "outcome": "WIN",
-        "score": "4-3",
-        "pickCount": 7
       }
     ],
     "2026-06-24": [
-      {
-        "pick": "Over 175.5",
-        "league": "WNBA",
-        "game": "Phoenix vs Indiana",
-        "outcome": "WIN",
-        "score": "111-109",
-        "pickCount": 5
-      },
       {
         "pick": "LAA -125",
         "league": "MLB",
@@ -320306,22 +319164,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "1-7",
         "pickCount": 4
-      },
-      {
-        "pick": "CLE -110",
-        "league": "MLB",
-        "game": "Seattle vs Cleveland",
-        "outcome": "LOSS",
-        "score": "3-1",
-        "pickCount": 6
-      },
-      {
-        "pick": "Under 8.0",
-        "league": "MLB",
-        "game": "Cincinnati vs Pittsburgh",
-        "outcome": "LOSS",
-        "score": "6-4",
-        "pickCount": 6
       }
     ],
     "2026-06-27": [
@@ -320332,14 +319174,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "1-4",
         "pickCount": 5
-      },
-      {
-        "pick": "CIN -118",
-        "league": "MLB",
-        "game": "Cincinnati vs Pittsburgh",
-        "outcome": "WIN",
-        "score": "9-7",
-        "pickCount": 6
       },
       {
         "pick": "Over 8.0",
@@ -320358,14 +319192,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "4-5",
         "pickCount": 5
-      },
-      {
-        "pick": "WAS -6.5",
-        "league": "WNBA",
-        "game": "Portland vs Washington",
-        "outcome": "LOSS",
-        "score": "123-124",
-        "pickCount": 6
       },
       {
         "pick": "Over 9.5",
@@ -320388,28 +319214,12 @@ const SEED_DATA = {
     ],
     "2026-06-30": [
       {
-        "pick": "TB -122",
-        "league": "MLB",
-        "game": "Tampa Bay vs Kansas City",
-        "outcome": "WIN",
-        "score": "10-4",
-        "pickCount": 13
-      },
-      {
         "pick": "Over 8.0",
         "league": "MLB",
         "game": "Pittsburgh vs Philadelphia",
         "outcome": "PUSH",
         "score": "0-8",
         "pickCount": 4
-      },
-      {
-        "pick": "TEX -120",
-        "league": "MLB",
-        "game": "Texas vs Cleveland",
-        "outcome": "WIN",
-        "score": "4-2",
-        "pickCount": 9
       }
     ],
     "2026-07-01": [
@@ -320428,25 +319238,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "6-4",
         "pickCount": 7
-      },
-      {
-        "pick": "TOR -105",
-        "league": "MLB",
-        "game": "NY Mets vs Toronto",
-        "outcome": "WIN",
-        "score": "3-9",
-        "pickCount": 7
       }
     ],
     "2026-07-02": [
-      {
-        "pick": "Over 169.5",
-        "league": "WNBA",
-        "game": "Dallas vs Connecticut",
-        "outcome": "LOSS",
-        "score": "86-83",
-        "pickCount": 4
-      },
       {
         "pick": "CLE -127",
         "league": "MLB",
@@ -320458,39 +319252,15 @@ const SEED_DATA = {
     ],
     "2026-07-03": [
       {
-        "pick": "Over 178.5",
-        "league": "WNBA",
-        "game": "Chicago vs Las Vegas",
-        "outcome": "WIN",
-        "score": "90-98",
-        "pickCount": 7
-      },
-      {
         "pick": "Over 9.5",
         "league": "MLB",
         "game": "Pittsburgh vs Washington",
         "outcome": "WIN",
         "score": "5-9",
         "pickCount": 6
-      },
-      {
-        "pick": "ATL -122",
-        "league": "MLB",
-        "game": "NY Mets vs Atlanta",
-        "outcome": "WIN",
-        "score": "3-5",
-        "pickCount": 7
       }
     ],
     "2026-07-04": [
-      {
-        "pick": "TB -110",
-        "league": "MLB",
-        "game": "Tampa Bay vs Houston",
-        "outcome": "LOSS",
-        "score": "8-10",
-        "pickCount": 8
-      },
       {
         "pick": "MIA -122",
         "league": "MLB",
@@ -320500,104 +319270,12 @@ const SEED_DATA = {
         "pickCount": 13
       }
     ],
-    "2026-07-05": [
-      {
-        "pick": "DET -127",
-        "league": "MLB",
-        "game": "Detroit vs Texas",
-        "outcome": "WIN",
-        "score": "6-3",
-        "pickCount": 16
-      },
-      {
-        "pick": "HAM -3.5",
-        "league": "CFL",
-        "game": "Winnipeg vs Hamilton",
-        "outcome": "LOSS",
-        "score": "14-13",
-        "pickCount": 6
-      }
-    ],
-    "2026-07-06": [
-      {
-        "pick": "MIL -116",
-        "league": "MLB",
-        "game": "Milwaukee vs St. Louis",
-        "outcome": "WIN",
-        "score": "4-3",
-        "pickCount": 13
-      },
-      {
-        "pick": "TB -127",
-        "league": "MLB",
-        "game": "NY Yankees vs Tampa Bay",
-        "outcome": "LOSS",
-        "score": "5-1",
-        "pickCount": 28
-      },
-      {
-        "pick": "TOR -116",
-        "league": "MLB",
-        "game": "Toronto vs San Francisco",
-        "outcome": "LOSS",
-        "score": "1-10",
-        "pickCount": 6
-      },
-      {
-        "pick": "WAS -122",
-        "league": "MLB",
-        "game": "Houston vs Washington",
-        "outcome": "WIN",
-        "score": "11-12",
-        "pickCount": 10
-      }
-    ],
-    "2026-07-07": [
-      {
-        "pick": "CHC -122",
-        "league": "MLB",
-        "game": "Chi. Cubs vs Baltimore",
-        "outcome": "WIN",
-        "score": "5-2",
-        "pickCount": 18
-      }
-    ],
+    "2026-07-05": [],
+    "2026-07-06": [],
+    "2026-07-07": [],
     "2026-07-08": [],
-    "2026-07-09": [
-      {
-        "pick": "SEA +12.5",
-        "league": "WNBA",
-        "game": "Seattle vs Atlanta",
-        "outcome": "WIN",
-        "score": "78-89",
-        "pickCount": 4
-      },
-      {
-        "pick": "Under 9.5",
-        "league": "MLB",
-        "game": "Philadelphia vs Cincinnati",
-        "outcome": "WIN",
-        "score": "1-0",
-        "pickCount": 8
-      },
-      {
-        "pick": "ATL -127",
-        "league": "MLB",
-        "game": "Atlanta vs Pittsburgh",
-        "outcome": "WIN",
-        "score": "10-5",
-        "pickCount": 10
-      }
-    ],
+    "2026-07-09": [],
     "2026-07-10": [
-      {
-        "pick": "CHC -122",
-        "league": "MLB",
-        "game": "Chi. Cubs vs Cincinnati",
-        "outcome": "LOSS",
-        "score": "0-4",
-        "pickCount": 19
-      },
       {
         "pick": "Under 9.0",
         "league": "MLB",
@@ -320615,28 +319293,12 @@ const SEED_DATA = {
         "pickCount": 4
       },
       {
-        "pick": "LA -1.5",
-        "league": "WNBA",
-        "game": "Chicago vs Los Angeles",
-        "outcome": "WIN",
-        "score": "87-102",
-        "pickCount": 4
-      },
-      {
         "pick": "Over 8.0",
         "league": "MLB",
         "game": "Toronto vs San Diego",
         "outcome": "PUSH",
         "score": "5-3",
         "pickCount": 4
-      },
-      {
-        "pick": "DET -127",
-        "league": "MLB",
-        "game": "Philadelphia vs Detroit",
-        "outcome": "WIN",
-        "score": "2-10",
-        "pickCount": 7
       }
     ],
     "2026-07-11": [
@@ -320665,89 +319327,12 @@ const SEED_DATA = {
         "pickCount": 5
       }
     ],
-    "2026-07-12": [
-      {
-        "pick": "LV -4.5",
-        "league": "WNBA",
-        "game": "Indiana vs Las Vegas",
-        "outcome": "LOSS",
-        "score": "109-75",
-        "pickCount": 6
-      },
-      {
-        "pick": "NYY -122",
-        "league": "MLB",
-        "game": "NY Yankees vs Washington",
-        "outcome": "WIN",
-        "score": "5-3",
-        "pickCount": 8
-      }
-    ],
+    "2026-07-12": [],
     "2026-07-13": [],
-    "2026-07-14": [
-      {
-        "pick": "Over 172.5",
-        "league": "WNBA",
-        "game": "Washington vs Toronto",
-        "outcome": "LOSS",
-        "score": "79-62",
-        "pickCount": 6
-      }
-    ],
-    "2026-07-15": [
-      {
-        "pick": "Over 165.5",
-        "league": "WNBA",
-        "game": "Golden State vs Indiana",
-        "outcome": "LOSS",
-        "score": "88-75",
-        "pickCount": 10
-      }
-    ],
-    "2026-07-16": [
-      {
-        "pick": "Over 160.5",
-        "league": "WNBA",
-        "game": "Portland vs Washington",
-        "outcome": "LOSS",
-        "score": "75-56",
-        "pickCount": 8
-      }
-    ],
-    "2026-07-17": [
-      {
-        "pick": "Under 9.5",
-        "league": "MLB",
-        "game": "LA Dodgers vs NY Yankees",
-        "outcome": "WIN",
-        "score": "2-1",
-        "pickCount": 6
-      },
-      {
-        "pick": "LA +1.5",
-        "league": "WNBA",
-        "game": "Los Angeles vs Chicago",
-        "outcome": "LOSS",
-        "score": "82-96",
-        "pickCount": 5
-      },
-      {
-        "pick": "LAD -122",
-        "league": "MLB",
-        "game": "LA Dodgers vs NY Yankees",
-        "outcome": "WIN",
-        "score": "2-1",
-        "pickCount": 7
-      },
-      {
-        "pick": "Over 184.5",
-        "league": "WNBA",
-        "game": "Los Angeles vs Chicago",
-        "outcome": "LOSS",
-        "score": "82-96",
-        "pickCount": 6
-      }
-    ],
+    "2026-07-14": [],
+    "2026-07-15": [],
+    "2026-07-16": [],
+    "2026-07-17": [],
     "2026-07-18": [
       {
         "pick": "AZ -127",
@@ -320756,14 +319341,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "3-5",
         "pickCount": 7
-      },
-      {
-        "pick": "Over 153.5",
-        "league": "WNBA",
-        "game": "Washington vs Golden State",
-        "outcome": "LOSS",
-        "score": "69-74",
-        "pickCount": 4
       },
       {
         "pick": "LAD -122",
@@ -320777,14 +319354,6 @@ const SEED_DATA = {
     "2026-07-19": [],
     "2026-07-20": [
       {
-        "pick": "Over 7.5",
-        "league": "MLB",
-        "game": "Chi. White Sox vs Texas",
-        "outcome": "WIN",
-        "score": "10-3",
-        "pickCount": 6
-      },
-      {
         "pick": "KC -127",
         "league": "MLB",
         "game": "San Francisco vs Kansas City",
@@ -320793,24 +319362,7 @@ const SEED_DATA = {
         "pickCount": 6
       }
     ],
-    "2026-07-21": [
-      {
-        "pick": "CHC -127",
-        "league": "MLB",
-        "game": "Detroit vs Chi. Cubs",
-        "outcome": "WIN",
-        "score": "2-11",
-        "pickCount": 16
-      },
-      {
-        "pick": "Under 8.5",
-        "league": "MLB",
-        "game": "LA Dodgers vs Philadelphia",
-        "outcome": "WIN",
-        "score": "2-1",
-        "pickCount": 7
-      }
-    ],
+    "2026-07-21": [],
     "2026-07-22": [
       {
         "pick": "CHC -122",
@@ -320829,22 +319381,6 @@ const SEED_DATA = {
         "pickCount": 9
       },
       {
-        "pick": "ATL -127",
-        "league": "MLB",
-        "game": "San Diego vs Atlanta",
-        "outcome": "WIN",
-        "score": "6-7",
-        "pickCount": 12
-      },
-      {
-        "pick": "TB -110",
-        "league": "MLB",
-        "game": "Tampa Bay vs Toronto",
-        "outcome": "WIN",
-        "score": "4-2",
-        "pickCount": 6
-      },
-      {
         "pick": "Over 7.5",
         "league": "MLB",
         "game": "Minnesota vs Cleveland",
@@ -320853,25 +319389,8 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-07-23": [
-      {
-        "pick": "Over 7.5",
-        "league": "MLB",
-        "game": "Arizona vs St. Louis",
-        "outcome": "WIN",
-        "score": "10-6",
-        "pickCount": 7
-      }
-    ],
+    "2026-07-23": [],
     "2026-07-24": [
-      {
-        "pick": "SEA -127",
-        "league": "MLB",
-        "game": "Seattle vs Texas",
-        "outcome": "LOSS",
-        "score": "4-5",
-        "pickCount": 8
-      },
       {
         "pick": "Over 8.0",
         "league": "MLB",
@@ -320879,38 +319398,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "4-2",
         "pickCount": 11
-      },
-      {
-        "pick": "Over 7.5",
-        "league": "MLB",
-        "game": "Seattle vs Texas",
-        "outcome": "WIN",
-        "score": "4-5",
-        "pickCount": 6
-      },
-      {
-        "pick": "BAL -127",
-        "league": "MLB",
-        "game": "Atlanta vs Baltimore",
-        "outcome": "LOSS",
-        "score": "7-6",
-        "pickCount": 10
-      },
-      {
-        "pick": "PIT -116",
-        "league": "MLB",
-        "game": "Chi. Cubs vs Pittsburgh",
-        "outcome": "LOSS",
-        "score": "3-2",
-        "pickCount": 5
-      },
-      {
-        "pick": "Over 8.0",
-        "league": "MLB",
-        "game": "Chi. Cubs vs Pittsburgh",
-        "outcome": "LOSS",
-        "score": "3-2",
-        "pickCount": 7
       }
     ],
     "2026-07-25": [
@@ -320923,34 +319410,10 @@ const SEED_DATA = {
         "pickCount": 5
       },
       {
-        "pick": "BAL -116",
-        "league": "MLB",
-        "game": "Atlanta vs Baltimore",
-        "outcome": "WIN",
-        "score": "2-3",
-        "pickCount": 7
-      },
-      {
-        "pick": "TEX -110",
-        "league": "MLB",
-        "game": "Seattle vs Texas",
-        "outcome": "WIN",
-        "score": "1-7",
-        "pickCount": 6
-      },
-      {
         "pick": "Under 8.0",
         "league": "MLB",
         "game": "Toronto vs Boston",
         "outcome": "WIN",
-        "score": "6-0",
-        "pickCount": 4
-      },
-      {
-        "pick": "BOS -116",
-        "league": "MLB",
-        "game": "Toronto vs Boston",
-        "outcome": "LOSS",
         "score": "6-0",
         "pickCount": 4
       },
@@ -320973,22 +319436,6 @@ const SEED_DATA = {
     ],
     "2026-07-26": [
       {
-        "pick": "LAA -127",
-        "league": "MLB",
-        "game": "LA Angels vs San Francisco",
-        "outcome": "WIN",
-        "score": "4-3",
-        "pickCount": 7
-      },
-      {
-        "pick": "TEX -116",
-        "league": "MLB",
-        "game": "Seattle vs Texas",
-        "outcome": "LOSS",
-        "score": "6-4",
-        "pickCount": 9
-      },
-      {
         "pick": "Under 10.5",
         "league": "MLB",
         "game": "Arizona vs Washington",
@@ -321005,33 +319452,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "8-5",
         "pickCount": 7
-      },
-      {
-        "pick": "ATL -122",
-        "league": "MLB",
-        "game": "Atlanta vs NY Mets",
-        "outcome": "LOSS",
-        "score": "3-14",
-        "pickCount": 8
       }
     ],
     "2026-07-28": [
-      {
-        "pick": "HOU -116",
-        "league": "MLB",
-        "game": "Houston vs LA Angels",
-        "outcome": "WIN",
-        "score": "3-2",
-        "pickCount": 7
-      },
-      {
-        "pick": "CHC -122",
-        "league": "MLB",
-        "game": "Chi. Cubs vs St. Louis",
-        "outcome": "WIN",
-        "score": "10-2",
-        "pickCount": 6
-      },
       {
         "pick": "CLE -130",
         "league": "MLB",
@@ -321087,30 +319510,6 @@ const SEED_DATA = {
     ],
     "2026-07-31": [
       {
-        "pick": "COL -116",
-        "league": "MLB",
-        "game": "Kansas City vs Colorado",
-        "outcome": "WIN",
-        "score": "1-3",
-        "pickCount": 6
-      },
-      {
-        "pick": "DAL -1.5",
-        "league": "WNBA",
-        "game": "Dallas vs Washington",
-        "outcome": "LOSS",
-        "score": "75-81",
-        "pickCount": 7
-      },
-      {
-        "pick": "Over 169.5",
-        "league": "WNBA",
-        "game": "Dallas vs Washington",
-        "outcome": "LOSS",
-        "score": "75-81",
-        "pickCount": 7
-      },
-      {
         "pick": "Under 9.0",
         "league": "MLB",
         "game": "NY Yankees vs Chi. Cubs",
@@ -321119,61 +319518,10 @@ const SEED_DATA = {
         "pickCount": 5
       }
     ],
-    "2026-08-01": [
-      {
-        "pick": "PIT -127",
-        "league": "MLB",
-        "game": "Pittsburgh vs Cincinnati",
-        "outcome": "WIN",
-        "score": "4-1",
-        "pickCount": 6
-      }
-    ],
-    "2026-08-02": [
-      {
-        "pick": "Under 7.5",
-        "league": "MLB",
-        "game": "Milwaukee vs LA Angels",
-        "outcome": "WIN",
-        "score": "0-3",
-        "pickCount": 7
-      }
-    ],
-    "2026-08-03": [
-      {
-        "pick": "Over 11.0",
-        "league": "MLB",
-        "game": "Tampa Bay vs Colorado",
-        "outcome": "WIN",
-        "score": "13-9",
-        "pickCount": 7
-      },
-      {
-        "pick": "TEX -116",
-        "league": "MLB",
-        "game": "San Francisco vs Texas",
-        "outcome": "LOSS",
-        "score": "5-1",
-        "pickCount": 4
-      },
-      {
-        "pick": "Over 184.5",
-        "league": "WNBA",
-        "game": "Las Vegas vs Atlanta",
-        "outcome": "WIN",
-        "score": "109-87",
-        "pickCount": 6
-      }
-    ],
+    "2026-08-01": [],
+    "2026-08-02": [],
+    "2026-08-03": [],
     "2026-08-04": [
-      {
-        "pick": "TOR +13.5",
-        "league": "WNBA",
-        "game": "Toronto vs Golden State",
-        "outcome": "WIN",
-        "score": "81-92",
-        "pickCount": 9
-      },
       {
         "pick": "Over 8.0",
         "league": "MLB",
@@ -321199,35 +319547,9 @@ const SEED_DATA = {
         "pickCount": 5
       }
     ],
-    "2026-08-05": [
-      {
-        "pick": "KC -122",
-        "league": "MLB",
-        "game": "Minnesota vs Kansas City",
-        "outcome": "WIN",
-        "score": "1-2",
-        "pickCount": 11
-      }
-    ],
-    "2026-08-06": [
-      {
-        "pick": "KC -127",
-        "league": "MLB",
-        "game": "Minnesota vs Kansas City",
-        "outcome": "LOSS",
-        "score": "4-3",
-        "pickCount": 16
-      }
-    ],
+    "2026-08-05": [],
+    "2026-08-06": [],
     "2026-08-07": [
-      {
-        "pick": "GS +1.5",
-        "league": "WNBA",
-        "game": "Golden State vs Dallas",
-        "outcome": "WIN",
-        "score": "94-76",
-        "pickCount": 6
-      },
       {
         "pick": "SD -125",
         "league": "MLB",
@@ -321243,25 +319565,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "3-5",
         "pickCount": 8
-      },
-      {
-        "pick": "Over 174.5",
-        "league": "WNBA",
-        "game": "Phoenix vs Connecticut",
-        "outcome": "LOSS",
-        "score": "72-75",
-        "pickCount": 4
       }
     ],
     "2026-08-08": [
-      {
-        "pick": "Under 181.5",
-        "league": "WNBA",
-        "game": "Seattle vs Portland",
-        "outcome": "LOSS",
-        "score": "93-100",
-        "pickCount": 6
-      },
       {
         "pick": "Over 7.0",
         "league": "MLB",
@@ -321269,34 +319575,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "3-2",
         "pickCount": 4
-      },
-      {
-        "pick": "DET -118",
-        "league": "MLB",
-        "game": "Detroit vs San Francisco",
-        "outcome": "WIN",
-        "score": "8-0",
-        "pickCount": 4
       }
     ],
-    "2026-08-09": [
-      {
-        "pick": "DET -122",
-        "league": "MLB",
-        "game": "Detroit vs San Francisco",
-        "outcome": "WIN",
-        "score": "3-1",
-        "pickCount": 10
-      },
-      {
-        "pick": "NY +1.5",
-        "league": "WNBA",
-        "game": "Las Vegas vs New York",
-        "outcome": "WIN",
-        "score": "71-111",
-        "pickCount": 7
-      }
-    ],
+    "2026-08-09": [],
     "2026-08-10": [
       {
         "pick": "Under 7.5",
@@ -321313,14 +319594,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "4-1",
         "pickCount": 11
-      },
-      {
-        "pick": "Under 190.5",
-        "league": "WNBA",
-        "game": "Toronto vs Atlanta",
-        "outcome": "LOSS",
-        "score": "95-107",
-        "pickCount": 4
       }
     ],
     "2026-08-11": [
@@ -321333,43 +319606,11 @@ const SEED_DATA = {
         "pickCount": 5
       },
       {
-        "pick": "MIN -119",
-        "league": "MLB",
-        "game": "Baltimore vs Minnesota",
-        "outcome": "LOSS",
-        "score": "5-2",
-        "pickCount": 10
-      },
-      {
-        "pick": "PIT -125",
-        "league": "MLB",
-        "game": "Pittsburgh vs Miami",
-        "outcome": "LOSS",
-        "score": "0-2",
-        "pickCount": 11
-      },
-      {
-        "pick": "Over 171.5",
-        "league": "WNBA",
-        "game": "Washington vs Las Vegas",
-        "outcome": "LOSS",
-        "score": "76-86",
-        "pickCount": 5
-      },
-      {
         "pick": "MIL -130",
         "league": "MLB",
         "game": "Milwaukee vs San Diego",
         "outcome": "LOSS",
         "score": "2-11",
-        "pickCount": 4
-      },
-      {
-        "pick": "LA -1.5",
-        "league": "WNBA",
-        "game": "Phoenix vs Los Angeles",
-        "outcome": "LOSS",
-        "score": "94-87",
         "pickCount": 4
       }
     ],
@@ -321391,14 +319632,6 @@ const SEED_DATA = {
         "pickCount": 8
       },
       {
-        "pick": "MIA -116",
-        "league": "MLB",
-        "game": "Pittsburgh vs Miami",
-        "outcome": "WIN",
-        "score": "2-8",
-        "pickCount": 4
-      },
-      {
         "pick": "Under 9.5",
         "league": "MLB",
         "game": "Tampa Bay vs Athletics",
@@ -321407,25 +319640,8 @@ const SEED_DATA = {
         "pickCount": 6
       }
     ],
-    "2026-08-13": [
-      {
-        "pick": "CLE -127",
-        "league": "MLB",
-        "game": "Cleveland vs Detroit",
-        "outcome": "LOSS",
-        "score": "0-3",
-        "pickCount": 9
-      }
-    ],
+    "2026-08-13": [],
     "2026-08-14": [
-      {
-        "pick": "TEX -104",
-        "league": "MLB",
-        "game": "Texas vs Athletics",
-        "outcome": "LOSS",
-        "score": "3-8",
-        "pickCount": 8
-      },
       {
         "pick": "HOU -127",
         "league": "MLB",
@@ -321436,22 +319652,6 @@ const SEED_DATA = {
       }
     ],
     "2026-08-15": [
-      {
-        "pick": "WAS -4.5",
-        "league": "WNBA",
-        "game": "Los Angeles vs Washington",
-        "outcome": "WIN",
-        "score": "70-80",
-        "pickCount": 5
-      },
-      {
-        "pick": "HOU -125",
-        "league": "MLB",
-        "game": "Seattle vs Houston",
-        "outcome": "LOSS",
-        "score": "10-5",
-        "pickCount": 8
-      },
       {
         "pick": "CIN -122",
         "league": "MLB",
@@ -321469,30 +319669,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "3-2",
         "pickCount": 5
-      },
-      {
-        "pick": "Over 182.5",
-        "league": "WNBA",
-        "game": "Indiana vs Atlanta",
-        "outcome": "WIN",
-        "score": "95-91",
-        "pickCount": 4
-      },
-      {
-        "pick": "SD -122",
-        "league": "MLB",
-        "game": "San Diego vs Cleveland",
-        "outcome": "WIN",
-        "score": "5-0",
-        "pickCount": 6
-      },
-      {
-        "pick": "PHI -119",
-        "league": "MLB",
-        "game": "Philadelphia vs Minnesota",
-        "outcome": "WIN",
-        "score": "7-5",
-        "pickCount": 6
       }
     ],
     "2026-08-17": [
@@ -321511,14 +319687,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "8-5",
         "pickCount": 7
-      },
-      {
-        "pick": "STL -120",
-        "league": "MLB",
-        "game": "St. Louis vs Cincinnati",
-        "outcome": "WIN",
-        "score": "2-1",
-        "pickCount": 6
       }
     ],
     "2026-08-18": [
@@ -321537,51 +319705,10 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "1-4",
         "pickCount": 7
-      },
-      {
-        "pick": "STL -122",
-        "league": "MLB",
-        "game": "St. Louis vs Cincinnati",
-        "outcome": "WIN",
-        "score": "3-0",
-        "pickCount": 6
-      },
-      {
-        "pick": "NYY -122",
-        "league": "MLB",
-        "game": "NY Yankees vs Baltimore",
-        "outcome": "WIN",
-        "score": "3-1",
-        "pickCount": 8
       }
     ],
-    "2026-08-19": [
-      {
-        "pick": "Over 11.5",
-        "league": "MLB",
-        "game": "LA Dodgers vs Colorado",
-        "outcome": "LOSS",
-        "score": "6-4",
-        "pickCount": 6
-      },
-      {
-        "pick": "PHI -130",
-        "league": "MLB",
-        "game": "Miami vs Philadelphia",
-        "outcome": "WIN",
-        "score": "1-4",
-        "pickCount": 11
-      }
-    ],
+    "2026-08-19": [],
     "2026-08-20": [
-      {
-        "pick": "STL -120",
-        "league": "MLB",
-        "game": "St. Louis vs Cincinnati",
-        "outcome": "WIN",
-        "score": "10-9",
-        "pickCount": 18
-      },
       {
         "pick": "MIL -130",
         "league": "MLB",
@@ -321589,25 +319716,9 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "4-7",
         "pickCount": 4
-      },
-      {
-        "pick": "NYY -125",
-        "league": "MLB",
-        "game": "NY Yankees vs Baltimore",
-        "outcome": "WIN",
-        "score": "6-1",
-        "pickCount": 11
       }
     ],
     "2026-08-21": [
-      {
-        "pick": "CHC -105",
-        "league": "MLB",
-        "game": "Chi. Cubs vs Seattle",
-        "outcome": "LOSS",
-        "score": "5-6",
-        "pickCount": 10
-      },
       {
         "pick": "WPG +5.5",
         "league": "CFL",
@@ -321619,28 +319730,12 @@ const SEED_DATA = {
     ],
     "2026-08-22": [
       {
-        "pick": "CHW -120",
-        "league": "MLB",
-        "game": "NY Mets vs Chi. White Sox",
-        "outcome": "LOSS",
-        "score": "10-5",
-        "pickCount": 8
-      },
-      {
         "pick": "TB -130",
         "league": "MLB",
         "game": "Tampa Bay vs Baltimore",
         "outcome": "LOSS",
         "score": "2-3",
         "pickCount": 10
-      },
-      {
-        "pick": "PHI -130",
-        "league": "MLB",
-        "game": "St. Louis vs Philadelphia",
-        "outcome": "WIN",
-        "score": "3-12",
-        "pickCount": 14
       }
     ],
     "2026-08-23": [
@@ -321661,24 +319756,7 @@ const SEED_DATA = {
         "pickCount": 9
       }
     ],
-    "2026-08-24": [
-      {
-        "pick": "SD -105",
-        "league": "MLB",
-        "game": "Pittsburgh vs San Diego",
-        "outcome": "LOSS",
-        "score": "3-2",
-        "pickCount": 6
-      },
-      {
-        "pick": "TB -130",
-        "league": "MLB",
-        "game": "Tampa Bay vs Detroit",
-        "outcome": "WIN",
-        "score": "4-1",
-        "pickCount": 7
-      }
-    ],
+    "2026-08-24": [],
     "2026-08-25": [
       {
         "pick": "Over 8.5",
@@ -321689,27 +319767,11 @@ const SEED_DATA = {
         "pickCount": 4
       },
       {
-        "pick": "SD -123",
-        "league": "MLB",
-        "game": "Pittsburgh vs San Diego",
-        "outcome": "LOSS",
-        "score": "1-0",
-        "pickCount": 8
-      },
-      {
         "pick": "STL -125",
         "league": "MLB",
         "game": "Baltimore vs St. Louis",
         "outcome": "LOSS",
         "score": "13-1",
-        "pickCount": 10
-      },
-      {
-        "pick": "TOR -120",
-        "league": "MLB",
-        "game": "Kansas City vs Toronto",
-        "outcome": "LOSS",
-        "score": "5-3",
         "pickCount": 10
       }
     ],
@@ -321721,14 +319783,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "4-10",
         "pickCount": 9
-      },
-      {
-        "pick": "AZ -110",
-        "league": "MLB",
-        "game": "Chi. Cubs vs Arizona",
-        "outcome": "WIN",
-        "score": "0-2",
-        "pickCount": 4
       },
       {
         "pick": "Over 8.0",
@@ -321763,25 +319817,9 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "5-1",
         "pickCount": 4
-      },
-      {
-        "pick": "Over 8.5",
-        "league": "MLB",
-        "game": "Baltimore vs St. Louis",
-        "outcome": "WIN",
-        "score": "5-7",
-        "pickCount": 6
       }
     ],
     "2026-08-28": [
-      {
-        "pick": "Over 8.5",
-        "league": "MLB",
-        "game": "Philadelphia vs LA Angels",
-        "outcome": "LOSS",
-        "score": "5-3",
-        "pickCount": 8
-      },
       {
         "pick": "PHI -127",
         "league": "MLB",
@@ -321789,14 +319827,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "5-3",
         "pickCount": 8
-      },
-      {
-        "pick": "MIN -116",
-        "league": "MLB",
-        "game": "Chi. White Sox vs Minnesota",
-        "outcome": "LOSS",
-        "score": "7-4",
-        "pickCount": 6
       },
       {
         "pick": "AZ -122",
@@ -321815,16 +319845,7 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-08-29": [
-      {
-        "pick": "NYY -120",
-        "league": "MLB",
-        "game": "Boston vs NY Yankees",
-        "outcome": "WIN",
-        "score": "2-9",
-        "pickCount": 13
-      }
-    ],
+    "2026-08-29": [],
     "2026-08-30": [
       {
         "pick": "NYM -127",
@@ -321833,26 +319854,9 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "6-3",
         "pickCount": 7
-      },
-      {
-        "pick": "WAS -116",
-        "league": "MLB",
-        "game": "Miami vs Washington",
-        "outcome": "LOSS",
-        "score": "6-2",
-        "pickCount": 6
       }
     ],
-    "2026-08-31": [
-      {
-        "pick": "MIA -118",
-        "league": "MLB",
-        "game": "Miami vs Washington",
-        "outcome": "LOSS",
-        "score": "3-6",
-        "pickCount": 4
-      }
-    ],
+    "2026-08-31": [],
     "2026-09-01": [
       {
         "pick": "CHC -125",
@@ -321882,14 +319886,6 @@ const SEED_DATA = {
       }
     ],
     "2026-09-03": [
-      {
-        "pick": "COLO +10.5",
-        "league": "NCAAF",
-        "game": "Colorado vs Georgia Tech",
-        "outcome": "WIN",
-        "score": "14-13",
-        "pickCount": 8
-      },
       {
         "pick": "Over 50.5",
         "league": "NCAAF",
@@ -321952,14 +319948,6 @@ const SEED_DATA = {
         "pickCount": 4
       },
       {
-        "pick": "Over 8.5",
-        "league": "MLB",
-        "game": "Washington vs LA Dodgers",
-        "outcome": "WIN",
-        "score": "5-7",
-        "pickCount": 6
-      },
-      {
         "pick": "Over 7.5",
         "league": "MLB",
         "game": "Athletics vs Seattle",
@@ -321976,14 +319964,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "2-3",
         "pickCount": 6
-      },
-      {
-        "pick": "SMU -2.5",
-        "league": "NCAAF",
-        "game": "SMU vs Florida State",
-        "outcome": "WIN",
-        "score": "27-24",
-        "pickCount": 8
       },
       {
         "pick": "Over 8.5",
@@ -322004,14 +319984,6 @@ const SEED_DATA = {
         "pickCount": 7
       },
       {
-        "pick": "STL -106",
-        "league": "MLB",
-        "game": "St. Louis vs San Francisco",
-        "outcome": "LOSS",
-        "score": "1-2",
-        "pickCount": 4
-      },
-      {
         "pick": "Over 9.0",
         "league": "MLB",
         "game": "Toronto vs Athletics",
@@ -322020,35 +319992,9 @@ const SEED_DATA = {
         "pickCount": 8
       }
     ],
-    "2026-09-09": [
-      {
-        "pick": "ATL -121",
-        "league": "MLB",
-        "game": "Tampa Bay vs Atlanta",
-        "outcome": "LOSS",
-        "score": "7-2",
-        "pickCount": 7
-      },
-      {
-        "pick": "CLE -108",
-        "league": "MLB",
-        "game": "Cleveland vs Baltimore",
-        "outcome": "LOSS",
-        "score": "5-9",
-        "pickCount": 9
-      }
-    ],
+    "2026-09-09": [],
     "2026-09-10": [],
-    "2026-09-11": [
-      {
-        "pick": "KU +5.5",
-        "league": "NCAAF",
-        "game": "Missouri vs Kansas",
-        "outcome": "LOSS",
-        "score": "38-21",
-        "pickCount": 8
-      }
-    ],
+    "2026-09-11": [],
     "2026-09-12": [
       {
         "pick": "Over 8.5",
@@ -322057,14 +320003,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "9-13",
         "pickCount": 4
-      },
-      {
-        "pick": "OKLA -5.5",
-        "league": "NCAAF",
-        "game": "Oklahoma vs Michigan",
-        "outcome": "LOSS",
-        "score": "10-17",
-        "pickCount": 8
       }
     ],
     "2026-09-13": [
@@ -322087,22 +320025,6 @@ const SEED_DATA = {
         "pickCount": 9
       },
       {
-        "pick": "NYM -124",
-        "league": "MLB",
-        "game": "Baltimore vs NY Mets",
-        "outcome": "LOSS",
-        "score": "2-1",
-        "pickCount": 7
-      },
-      {
-        "pick": "Over 7.0",
-        "league": "MLB",
-        "game": "Chi. White Sox vs Cleveland",
-        "outcome": "WIN",
-        "score": "7-3",
-        "pickCount": 6
-      },
-      {
         "pick": "Over 8.0",
         "league": "MLB",
         "game": "Baltimore vs NY Mets",
@@ -322120,33 +320042,9 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "4-8",
         "pickCount": 4
-      },
-      {
-        "pick": "TOR -127",
-        "league": "MLB",
-        "game": "Detroit vs Toronto",
-        "outcome": "WIN",
-        "score": "1-5",
-        "pickCount": 9
-      },
-      {
-        "pick": "Over 7.0",
-        "league": "MLB",
-        "game": "Chi. White Sox vs Cleveland",
-        "outcome": "WIN",
-        "score": "3-6",
-        "pickCount": 6
       }
     ],
     "2026-09-17": [
-      {
-        "pick": "Over 54.5",
-        "league": "NFL",
-        "game": "Detroit vs Buffalo",
-        "outcome": "WIN",
-        "score": "31-41",
-        "pickCount": 9
-      },
       {
         "pick": "Over 7.5",
         "league": "MLB",
@@ -322156,56 +320054,15 @@ const SEED_DATA = {
         "pickCount": 4
       },
       {
-        "pick": "BUF -4.5",
-        "league": "NFL",
-        "game": "Detroit vs Buffalo",
-        "outcome": "WIN",
-        "score": "31-41",
-        "pickCount": 10
-      },
-      {
         "pick": "MIN -130",
         "league": "MLB",
         "game": "Minnesota vs LA Angels",
         "outcome": "LOSS",
         "score": "4-5",
         "pickCount": 7
-      },
-      {
-        "pick": "SYR +10.5",
-        "league": "NCAAF",
-        "game": "Syracuse vs Pittsburgh",
-        "outcome": "LOSS",
-        "score": "13-27",
-        "pickCount": 6
-      },
-      {
-        "pick": "CHW -117",
-        "league": "MLB",
-        "game": "Detroit vs Chi. White Sox",
-        "outcome": "WIN",
-        "score": "1-3",
-        "pickCount": 7
       }
     ],
-    "2026-09-18": [
-      {
-        "pick": "MIA -20.5",
-        "league": "NCAAF",
-        "game": "Miami (FL) vs Wake Forest",
-        "outcome": "LOSS",
-        "score": "33-20",
-        "pickCount": 6
-      },
-      {
-        "pick": "ATL -120",
-        "league": "MLB",
-        "game": "Atlanta vs Houston",
-        "outcome": "WIN",
-        "score": "6-2",
-        "pickCount": 7
-      }
-    ],
+    "2026-09-18": [],
     "2026-09-19": [
       {
         "pick": "CHW -130",
@@ -322258,33 +320115,8 @@ const SEED_DATA = {
         "pickCount": 5
       }
     ],
-    "2026-09-21": [
-      {
-        "pick": "Over 8.5",
-        "league": "MLB",
-        "game": "Minnesota vs San Francisco",
-        "outcome": "LOSS",
-        "score": "2-5",
-        "pickCount": 6
-      },
-      {
-        "pick": "TOR -108",
-        "league": "MLB",
-        "game": "Toronto vs Baltimore",
-        "outcome": "LOSS",
-        "score": "3-4",
-        "pickCount": 6
-      }
-    ],
+    "2026-09-21": [],
     "2026-09-22": [
-      {
-        "pick": "GS -14.5",
-        "league": "WNBA",
-        "game": "Golden State vs Portland",
-        "outcome": "LOSS",
-        "score": "82-90",
-        "pickCount": 5
-      },
       {
         "pick": "LAD -122",
         "league": "MLB",
@@ -322333,79 +320165,11 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-09-27": [
-      {
-        "pick": "TB +1.5",
-        "league": "NFL",
-        "game": "Minnesota vs Tampa Bay",
-        "outcome": "LOSS",
-        "score": "23-16",
-        "pickCount": 6
-      },
-      {
-        "pick": "CIN -3.5",
-        "league": "NFL",
-        "game": "Cincinnati vs Pittsburgh",
-        "outcome": "LOSS",
-        "score": "27-30",
-        "pickCount": 9
-      }
-    ],
+    "2026-09-27": [],
     "2026-09-28": [],
-    "2026-09-29": [
-      {
-        "pick": "SD -130",
-        "league": "MLB",
-        "game": "Chi. Cubs vs San Diego",
-        "outcome": "WIN",
-        "score": "0-8",
-        "pickCount": 10
-      },
-      {
-        "pick": "CAR -130",
-        "league": "NHL",
-        "game": "Florida vs Carolina",
-        "outcome": "LOSS",
-        "score": "1-0",
-        "pickCount": 4
-      },
-      {
-        "pick": "HOU -126",
-        "league": "MLB",
-        "game": "Chi. White Sox vs Houston",
-        "outcome": "LOSS",
-        "score": "6-3",
-        "pickCount": 7
-      }
-    ],
-    "2026-09-30": [
-      {
-        "pick": "PHI -114",
-        "league": "MLB",
-        "game": "Philadelphia vs Atlanta",
-        "outcome": "WIN",
-        "score": "4-3",
-        "pickCount": 7
-      }
-    ],
-    "2026-10-01": [
-      {
-        "pick": "Over 7.5",
-        "league": "MLB",
-        "game": "Philadelphia vs Atlanta",
-        "outcome": "WIN",
-        "score": "2-6",
-        "pickCount": 7
-      },
-      {
-        "pick": "PHI -111",
-        "league": "MLB",
-        "game": "Philadelphia vs Atlanta",
-        "outcome": "LOSS",
-        "score": "2-6",
-        "pickCount": 6
-      }
-    ],
+    "2026-09-29": [],
+    "2026-09-30": [],
+    "2026-10-01": [],
     "2026-10-02": [],
     "2026-10-03": [
       {
@@ -322427,60 +320191,9 @@ const SEED_DATA = {
         "pickCount": 7
       }
     ],
-    "2026-10-05": [
-      {
-        "pick": "Over 47.5",
-        "league": "NFL",
-        "game": "Atlanta vs New Orleans",
-        "outcome": "WIN",
-        "score": "45-24",
-        "pickCount": 11
-      },
-      {
-        "pick": "BOS -102",
-        "league": "NHL",
-        "game": "Ottawa vs Boston",
-        "outcome": "LOSS",
-        "score": "4-1",
-        "pickCount": 4
-      }
-    ],
-    "2026-10-06": [
-      {
-        "pick": "NJ -130",
-        "league": "NHL",
-        "game": "Utah vs New Jersey",
-        "outcome": "LOSS",
-        "score": "5-3",
-        "pickCount": 4
-      }
-    ],
-    "2026-10-07": [
-      {
-        "pick": "MIL -107",
-        "league": "MLB",
-        "game": "Milwaukee vs San Diego",
-        "outcome": "WIN",
-        "score": "3-1",
-        "pickCount": 12
-      },
-      {
-        "pick": "Over 50.5",
-        "league": "NCAAF",
-        "game": "JSU vs Kennesaw State",
-        "outcome": "WIN",
-        "score": "27-26",
-        "pickCount": 6
-      },
-      {
-        "pick": "CHW -118",
-        "league": "MLB",
-        "game": "Cleveland vs Chi. White Sox",
-        "outcome": "LOSS",
-        "score": "9-3",
-        "pickCount": 5
-      }
-    ],
+    "2026-10-05": [],
+    "2026-10-06": [],
+    "2026-10-07": [],
     "2026-10-08": [
       {
         "pick": "Over 59.5",
@@ -322489,14 +320202,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "56-49",
         "pickCount": 6
-      },
-      {
-        "pick": "STL -130",
-        "league": "NHL",
-        "game": "San Jose vs St. Louis",
-        "outcome": "LOSS",
-        "score": "3-2",
-        "pickCount": 4
       }
     ],
     "2026-10-09": [
@@ -322507,14 +320212,6 @@ const SEED_DATA = {
         "outcome": "WIN",
         "score": "20-44",
         "pickCount": 6
-      },
-      {
-        "pick": "WIN -125",
-        "league": "NHL",
-        "game": "Anaheim vs Winnipeg",
-        "outcome": "LOSS",
-        "score": "5-1",
-        "pickCount": 4
       }
     ],
     "2026-10-10": [
@@ -322555,52 +320252,9 @@ const SEED_DATA = {
         "pickCount": 9
       }
     ],
-    "2026-10-13": [
-      {
-        "pick": "VEG -125",
-        "league": "NHL",
-        "game": "Vegas vs Nashville",
-        "outcome": "WIN",
-        "score": "5-2",
-        "pickCount": 6
-      },
-      {
-        "pick": "Over 47.5",
-        "league": "NCAAF",
-        "game": "Delaware vs Middle Tennessee",
-        "outcome": "WIN",
-        "score": "30-33",
-        "pickCount": 6
-      },
-      {
-        "pick": "DEL -1.5",
-        "league": "NCAAF",
-        "game": "Delaware vs Middle Tennessee",
-        "outcome": "LOSS",
-        "score": "30-33",
-        "pickCount": 6
-      }
-    ],
-    "2026-10-14": [
-      {
-        "pick": "Over 52.5",
-        "league": "NCAAF",
-        "game": "Kennesaw State vs Missouri State",
-        "outcome": "LOSS",
-        "score": "21-24",
-        "pickCount": 9
-      }
-    ],
-    "2026-10-15": [
-      {
-        "pick": "Over 41.5",
-        "league": "NFL",
-        "game": "Seattle vs Denver",
-        "outcome": "LOSS",
-        "score": "14-17",
-        "pickCount": 10
-      }
-    ],
+    "2026-10-13": [],
+    "2026-10-14": [],
+    "2026-10-15": [],
     "2026-10-16": [],
     "2026-10-17": [
       {
@@ -322620,16 +320274,7 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-10-18": [
-      {
-        "pick": "BUF -5.5",
-        "league": "NFL",
-        "game": "Buffalo vs Las Vegas",
-        "outcome": "LOSS",
-        "score": "33-30",
-        "pickCount": 9
-      }
-    ],
+    "2026-10-18": [],
     "2026-10-19": [],
     "2026-10-20": [
       {
@@ -322639,28 +320284,11 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "13-20",
         "pickCount": 4
-      },
-      {
-        "pick": "BOS -1.5",
-        "league": "NBA",
-        "game": "Boston vs Detroit",
-        "outcome": "LOSS",
-        "score": "113-121",
-        "pickCount": 6
       }
     ],
     "2026-10-21": [],
     "2026-10-22": [],
-    "2026-10-23": [
-      {
-        "pick": "COL -125",
-        "league": "NHL",
-        "game": "Tampa Bay vs Colorado",
-        "outcome": "WIN",
-        "score": "3-6",
-        "pickCount": 6
-      }
-    ],
+    "2026-10-23": [],
     "2026-10-24": [
       {
         "pick": "ARIZ -9.5",
@@ -322693,14 +320321,6 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "93-98",
         "pickCount": 4
-      },
-      {
-        "pick": "SEA -122",
-        "league": "NHL",
-        "game": "Seattle vs Calgary",
-        "outcome": "LOSS",
-        "score": "2-6",
-        "pickCount": 4
       }
     ],
     "2026-10-31": [],
@@ -322714,34 +320334,8 @@ const SEED_DATA = {
         "pickCount": 7
       }
     ],
-    "2026-11-02": [
-      {
-        "pick": "Over 46.5",
-        "league": "NFL",
-        "game": "Chicago vs Seattle",
-        "outcome": "WIN",
-        "score": "34-17",
-        "pickCount": 6
-      },
-      {
-        "pick": "SEA -3.5",
-        "league": "NFL",
-        "game": "Chicago vs Seattle",
-        "outcome": "LOSS",
-        "score": "34-17",
-        "pickCount": 13
-      }
-    ],
-    "2026-11-03": [
-      {
-        "pick": "COL -125",
-        "league": "NHL",
-        "game": "Colorado vs Columbus",
-        "outcome": "LOSS",
-        "score": "2-7",
-        "pickCount": 4
-      }
-    ],
+    "2026-11-02": [],
+    "2026-11-03": [],
     "2026-11-04": [
       {
         "pick": "MEM -5.5",
@@ -322752,16 +320346,7 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-11-05": [
-      {
-        "pick": "Over 40.5",
-        "league": "NFL",
-        "game": "Jacksonville vs Baltimore",
-        "outcome": "WIN",
-        "score": "33-10",
-        "pickCount": 6
-      }
-    ],
+    "2026-11-05": [],
     "2026-11-06": [
       {
         "pick": "Under 50.5",
@@ -322769,14 +320354,6 @@ const SEED_DATA = {
         "game": "Nebraska vs Illinois",
         "outcome": "WIN",
         "score": "13-24",
-        "pickCount": 4
-      },
-      {
-        "pick": "CAL -122",
-        "league": "NHL",
-        "game": "Anaheim vs Calgary",
-        "outcome": "LOSS",
-        "score": "5-3",
         "pickCount": 4
       }
     ],
@@ -322799,14 +320376,6 @@ const SEED_DATA = {
       }
     ],
     "2026-11-08": [
-      {
-        "pick": "CHI -6.5",
-        "league": "NFL",
-        "game": "Tampa Bay vs Chicago",
-        "outcome": "LOSS",
-        "score": "24-27",
-        "pickCount": 10
-      },
       {
         "pick": "DEN -2.5",
         "league": "NFL",
@@ -322846,34 +320415,8 @@ const SEED_DATA = {
         "pickCount": 8
       }
     ],
-    "2026-11-13": [
-      {
-        "pick": "FSU +3.5",
-        "league": "NCAAF",
-        "game": "Florida State vs Pittsburgh",
-        "outcome": "WIN",
-        "score": "16-10",
-        "pickCount": 6
-      }
-    ],
-    "2026-11-14": [
-      {
-        "pick": "MON -122",
-        "league": "NHL",
-        "game": "Colorado vs Montreal",
-        "outcome": "LOSS",
-        "score": "4-1",
-        "pickCount": 4
-      },
-      {
-        "pick": "OTT -130",
-        "league": "NHL",
-        "game": "Ottawa vs Pittsburgh",
-        "outcome": "WIN",
-        "score": "4-1",
-        "pickCount": 9
-      }
-    ],
+    "2026-11-13": [],
+    "2026-11-14": [],
     "2026-11-15": [
       {
         "pick": "JAC -10.5",
@@ -322881,14 +320424,6 @@ const SEED_DATA = {
         "game": "Jacksonville vs Tennessee",
         "outcome": "WIN",
         "score": "40-23",
-        "pickCount": 6
-      },
-      {
-        "pick": "BUF -8.5",
-        "league": "NFL",
-        "game": "Buffalo vs N.Y. Jets",
-        "outcome": "WIN",
-        "score": "31-12",
         "pickCount": 6
       }
     ],
@@ -322916,28 +320451,12 @@ const SEED_DATA = {
     "2026-11-20": [],
     "2026-11-21": [
       {
-        "pick": "NYI -130",
-        "league": "NHL",
-        "game": "NY Islanders vs Detroit",
-        "outcome": "WIN",
-        "score": "3-2",
-        "pickCount": 6
-      },
-      {
         "pick": "NY -5.5",
         "league": "NBA",
         "game": "Portland vs New York",
         "outcome": "LOSS",
         "score": "96-97",
         "pickCount": 4
-      },
-      {
-        "pick": "UCLA -3.5",
-        "league": "NCAAF",
-        "game": "UCLA vs Michigan",
-        "outcome": "LOSS",
-        "score": "16-18",
-        "pickCount": 6
       }
     ],
     "2026-11-22": [
@@ -322966,65 +320485,13 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-11-23": [
-      {
-        "pick": "PHI -1.5",
-        "league": "NBA",
-        "game": "Portland vs Philadelphia",
-        "outcome": "LOSS",
-        "score": "128-111",
-        "pickCount": 7
-      },
-      {
-        "pick": "CIN -6.5",
-        "league": "NFL",
-        "game": "Cincinnati vs Washington",
-        "outcome": "LOSS",
-        "score": "20-22",
-        "pickCount": 12
-      }
-    ],
+    "2026-11-23": [],
     "2026-11-24": [],
-    "2026-11-25": [
-      {
-        "pick": "COL -130",
-        "league": "NHL",
-        "game": "Montreal vs Colorado",
-        "outcome": "WIN",
-        "score": "0-6",
-        "pickCount": 4
-      }
-    ],
-    "2026-11-26": [
-      {
-        "pick": "BUF -2.5",
-        "league": "NFL",
-        "game": "Kansas City vs Buffalo",
-        "outcome": "WIN",
-        "score": "10-13",
-        "pickCount": 9
-      }
-    ],
-    "2026-11-27": [
-      {
-        "pick": "FLA -112",
-        "league": "NHL",
-        "game": "Florida vs Washington",
-        "outcome": "WIN",
-        "score": "3-2",
-        "pickCount": 4
-      }
-    ],
+    "2026-11-25": [],
+    "2026-11-26": [],
+    "2026-11-27": [],
     "2026-11-28": [],
     "2026-11-29": [
-      {
-        "pick": "SEA -1.5",
-        "league": "NFL",
-        "game": "Seattle vs San Francisco",
-        "outcome": "LOSS",
-        "score": "17-20",
-        "pickCount": 6
-      },
       {
         "pick": "JAC -14.5",
         "league": "NFL",
@@ -323735,7 +321202,7 @@ const SEED_DATA = {
     "totalLosses": 1234
   },
   "meta": {
-    "lastUpdated": "Dec 2, 2026 at 1:41 PM EST"
+    "lastUpdated": "Dec 2, 2026 at 1:56 PM EST"
   }
 };
 
@@ -323900,8 +321367,8 @@ function render() {
   document.getElementById('statScope').textContent = `${results.length} today, ${futurePicks.length} future`;
 
   const tally = buildTally(results);
-  // Most popular pick: 4+ picks, 0 opposition, rank<=50, exclude NHL, skip 7-9 count range
-  const topPick = tally.find(t => t.count >= 4 && t.oppositeCount === 0 && t.bestRank <= 50 && t.league !== 'NHL' && !(t.count >= 7 && t.count <= 9)) || null;
+  // Most popular pick = most-picked 💰 pick
+  const topPick = topPickOf(tally);
   document.getElementById('statTopPick').textContent = topPick ? topPick.pick : '--';
 
   // Determine active date scope for stats
@@ -323923,9 +321390,8 @@ function render() {
   activeDates.forEach(oDate => {
     if (!db.outcomes[oDate]) return;
     const dayRes = (db.days[oDate]?.results || []).filter(r => pickDateMatchesScrapeDate(r.date, oDate));
-    const dayTally = buildTally(dayRes).filter(t => t.count >= 4 && t.oppositeCount === 0 && t.bestRank <= 50 && t.league !== 'NHL' && !(t.count >= 7 && t.count <= 9));
-    if (dayTally.length === 0) return;
-    const dayTop = dayTally[0];
+    const dayTop = topPickOf(buildTally(dayRes));
+    if (!dayTop) return;
     const oc = Array.isArray(db.outcomes[oDate]) ? db.outcomes[oDate] : [];
     const matched = oc.find(o => normalizePick(o.pick).key === normalizePick(dayTop.pick).key && o.game === dayTop.game) ||
       oc.find(o => normalizePick(o.pick).key === normalizePick(dayTop.pick).key && gamesMatch(o.game, dayTop.game));
@@ -324063,14 +321529,20 @@ function buildTally(results) {
   return entries.sort((a, b) => b.count - a.count || a.bestRank - b.bestRank);
 }
 
-// A pick qualifies as a 💰 pick if:
-// - 4+ picks with 0 opposing picks AND at least one picker ranked top 50, OR
-// - 6+ picks with 2 or fewer opposing picks AND at least one picker ranked top 50
+// A pick qualifies as a 💰 pick if ALL of these hold (Dec 2026 tuning, 62% historically):
+// - 4+ picks, 0 opposing picks, at least one picker ranked top 50
+// - not WNBA or NHL (0-opposition consensus there went 16-32)
+// - not a coin-flip moneyline (anything priced better than -121, e.g. -110, +105)
+const EXCLUDED_LEAGUES = ['WNBA', 'NHL'];
 function isQualifiedPick(t) {
-  if (t.count >= 4 && t.oppositeCount === 0 && t.bestRank <= 50) return true;
-  if (t.count >= 6 && t.oppositeCount <= 2 && t.bestRank <= 50) return true;
-  return false;
+  if (!(t.count >= 4 && t.oppositeCount === 0 && t.bestRank <= 50)) return false;
+  if (EXCLUDED_LEAGUES.includes(t.league)) return false;
+  const m = /^[A-Z]{2,5}\s*([+-][\d.]+)$/.exec(t.pick || '');
+  if (m && Math.abs(parseFloat(m[1])) >= 100 && parseFloat(m[1]) > -121) return false;
+  return true;
 }
+// Top Pick = the most-picked 💰 pick of the day (tally is already sorted by count, then best rank)
+function topPickOf(tally) { return tally.find(t => isQualifiedPick(t)) || null; }
 
 // Fuzzy game match - requires BOTH teams to be present
 function gamesMatch(game1, game2) {
@@ -324386,7 +321858,7 @@ function renderOutcomeHistory() {
     const losses = enriched.filter(o => o.outcome === 'LOSS').length;
     const total = wins + losses;
     const wr = total > 0 ? `${Math.round(wins/total*100)}%` : 'N/A';
-    const tallyTop = tally4.find(t => t.oppositeCount === 0 && t.league !== 'NHL' && !(t.count >= 7 && t.count <= 9)) || null;
+    const tallyTop = tally4[0] || null;
     let topPickCell = '--';
     if (tallyTop) {
       const tNorm = normalizePick(tallyTop.pick);
@@ -324408,7 +321880,7 @@ function renderOutcomeHistory() {
       bPicks += enriched.length;
       bWins += enriched.filter(o => o.outcome === 'WIN').length;
       bLosses += enriched.filter(o => o.outcome === 'LOSS').length;
-      const tallyTop = tally4.find(t => t.oppositeCount === 0 && t.league !== 'NHL' && !(t.count >= 7 && t.count <= 9)) || null;
+      const tallyTop = tally4[0] || null;
       if (tallyTop && tallyTop.count > bestCount) {
         bestCount = tallyTop.count;
         const tNorm = normalizePick(tallyTop.pick);
