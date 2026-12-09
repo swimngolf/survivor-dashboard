@@ -258,7 +258,7 @@ tr:hover td { background: #1c2128; }
   <div class="grid-2">
     <div class="panel">
       <h2>📊 Pick Distribution</h2>
-      <p style="font-size:11px;color:#8b949e;margin:-4px 0 10px 0">💰 = Qualifies: 4+ picks, no opposing picks, a top-50 picker, not WNBA/NHL, and not a coin-flip moneyline (-120 or shorter). <span style="color:#f85149;font-weight:600">Opposite</span> = Split action, avoid.</p>
+      <p style="font-size:11px;color:#8b949e;margin:-4px 0 10px 0">💰 = Qualifies: 4+ picks (3+ for NCAAB), no opposing picks, a top-50 picker, not WNBA/NHL, and not a coin-flip moneyline (-120 or shorter). <span style="color:#f85149;font-weight:600">Opposite</span> = Split action, avoid.</p>
       <div id="pickBars"></div>
     </div>
     <div class="panel">
@@ -328250,6 +328250,14 @@ const SEED_DATA = {
     "2026-10-31": [],
     "2026-11-01": [
       {
+        "pick": "VILL -7.5",
+        "league": "NCAAB",
+        "game": "Villanova vs Notre Dame",
+        "outcome": "LOSS",
+        "score": "74-72",
+        "pickCount": 3
+      },
+      {
         "pick": "NYJ -1.5",
         "league": "NFL",
         "game": "Las Vegas vs N.Y. Jets",
@@ -328270,7 +328278,16 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-11-05": [],
+    "2026-11-05": [
+      {
+        "pick": "MCNS -1.5",
+        "league": "NCAAB",
+        "game": "McNeese St. vs North Texas",
+        "outcome": "LOSS",
+        "score": "67-77",
+        "pickCount": 3
+      }
+    ],
     "2026-11-06": [
       {
         "pick": "Under 50.5",
@@ -328318,7 +328335,16 @@ const SEED_DATA = {
       }
     ],
     "2026-11-09": [],
-    "2026-11-10": [],
+    "2026-11-10": [
+      {
+        "pick": "Over 148.5",
+        "league": "NCAAB",
+        "game": "SE Louisiana vs Mississippi",
+        "outcome": "LOSS",
+        "score": "51-91",
+        "pickCount": 3
+      }
+    ],
     "2026-11-11": [
       {
         "pick": "BOS -5.5",
@@ -328339,7 +328365,16 @@ const SEED_DATA = {
         "pickCount": 8
       }
     ],
-    "2026-11-13": [],
+    "2026-11-13": [
+      {
+        "pick": "GTWN +4.5",
+        "league": "NCAAB",
+        "game": "Georgetown vs Clemson",
+        "outcome": "WIN",
+        "score": "85-78",
+        "pickCount": 3
+      }
+    ],
     "2026-11-14": [],
     "2026-11-15": [
       {
@@ -328361,6 +328396,14 @@ const SEED_DATA = {
         "pickCount": 4
       },
       {
+        "pick": "UCLA -31.5",
+        "league": "NCAAB",
+        "game": "Long Beach St. vs UCLA",
+        "outcome": "WIN",
+        "score": "66-105",
+        "pickCount": 3
+      },
+      {
         "pick": "Over 39.5",
         "league": "NFL",
         "game": "L.A. Chargers vs Baltimore",
@@ -328370,8 +328413,26 @@ const SEED_DATA = {
       }
     ],
     "2026-11-17": [],
-    "2026-11-18": [],
-    "2026-11-19": [],
+    "2026-11-18": [
+      {
+        "pick": "ARIZ -2.5",
+        "league": "NCAAB",
+        "game": "Connecticut vs Arizona",
+        "outcome": "WIN",
+        "score": "79-85",
+        "pickCount": 3
+      }
+    ],
+    "2026-11-19": [
+      {
+        "pick": "NCST -2.5",
+        "league": "NCAAB",
+        "game": "Murray St. vs NC State",
+        "outcome": "WIN",
+        "score": "83-93",
+        "pickCount": 3
+      }
+    ],
     "2026-11-20": [],
     "2026-11-21": [
       {
@@ -328409,9 +328470,36 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-11-23": [],
-    "2026-11-24": [],
-    "2026-11-25": [],
+    "2026-11-23": [
+      {
+        "pick": "WASH +11.5",
+        "league": "NCAAB",
+        "game": "Washington vs Brigham Young",
+        "outcome": "WIN",
+        "score": "77-83",
+        "pickCount": 3
+      }
+    ],
+    "2026-11-24": [
+      {
+        "pick": "UNCO -3.5",
+        "league": "NCAAB",
+        "game": "SE Louisiana vs Northern CO",
+        "outcome": "LOSS",
+        "score": "70-60",
+        "pickCount": 3
+      }
+    ],
+    "2026-11-25": [
+      {
+        "pick": "TXST -23.5",
+        "league": "NCAAB",
+        "game": "Alcorn St. vs Texas State",
+        "outcome": "WIN",
+        "score": "70-97",
+        "pickCount": 3
+      }
+    ],
     "2026-11-26": [],
     "2026-11-27": [],
     "2026-11-28": [],
@@ -328443,6 +328531,22 @@ const SEED_DATA = {
         "outcome": "LOSS",
         "score": "104-96",
         "pickCount": 4
+      },
+      {
+        "pick": "IUPU -2.5",
+        "league": "NCAAB",
+        "game": "Robert Morris vs IUPUI",
+        "outcome": "WIN",
+        "score": "67-70",
+        "pickCount": 3
+      },
+      {
+        "pick": "COR +1.5",
+        "league": "NCAAB",
+        "game": "Cornell vs LIU",
+        "outcome": "WIN",
+        "score": "92-81",
+        "pickCount": 3
       }
     ],
     "2026-12-03": [
@@ -328503,7 +328607,16 @@ const SEED_DATA = {
         "pickCount": 4
       }
     ],
-    "2026-12-08": [],
+    "2026-12-08": [
+      {
+        "pick": "LAS -1.5",
+        "league": "NCAAB",
+        "game": "La Salle vs Monmouth-NJ",
+        "outcome": "WIN",
+        "score": "73-68",
+        "pickCount": 3
+      }
+    ],
     "2026-12-09": []
   },
   "fades": {
@@ -330099,7 +330212,7 @@ const SEED_DATA = {
     "totalLosses": 1310
   },
   "meta": {
-    "lastUpdated": "Dec 9, 2026 at 1:36 PM EST"
+    "lastUpdated": "Dec 9, 2026 at 1:52 PM EST"
   }
 };
 
@@ -330483,8 +330596,10 @@ function buildTally(results) {
 // - not WNBA or NHL (0-opposition consensus there went 16-32)
 // - not a coin-flip moneyline (anything priced better than -121, e.g. -110, +105)
 const EXCLUDED_LEAGUES = ['WNBA', 'NHL'];
+// Minimum pickers per league (default 4). NCAAB trial at 3+ since Dec 2026: review/revert in January 2027.
+const MIN_PICKS = { NCAAB: 3 };
 function isQualifiedPick(t) {
-  if (!(t.count >= 4 && t.oppositeCount === 0 && t.bestRank <= 50)) return false;
+  if (!(t.count >= (MIN_PICKS[t.league] || 4) && t.oppositeCount === 0 && t.bestRank <= 50)) return false;
   if (EXCLUDED_LEAGUES.includes(t.league)) return false;
   const m = /^[A-Z]{2,5}\s*([+-][\d.]+)$/.exec(t.pick || '');
   if (m && Math.abs(parseFloat(m[1])) >= 100 && parseFloat(m[1]) > -121) return false;
