@@ -332450,7 +332450,7 @@ const SEED_DATA = {
     "totalLosses": 1326
   },
   "meta": {
-    "lastUpdated": "Dec 11, 2026 at 1:36 PM EST"
+    "lastUpdated": "Dec 11, 2026 at 1:40 PM EST"
   }
 };
 
@@ -333139,7 +333139,7 @@ function getEnrichedOutcomes(date) {
           (o.game.toLowerCase().includes(tTeams[0]) && o.game.toLowerCase().includes(tTeams[1]));
       });
     return { ...o, pickCount: tallyMatch ? tallyMatch.count : (o.pickCount || 0) };
-  }).filter(o => o.pickCount >= 4);
+  }).filter(o => o.pickCount >= (MIN_PICKS[o.league] || 4));
   return { enriched, tally4 };
 }
 
